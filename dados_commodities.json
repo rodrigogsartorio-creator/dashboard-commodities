@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-27T16:40:32",
+  "ultima_atualizacao": "2026-11-30T07:50:24",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.543,
@@ -8,18 +8,18 @@
     "ask": 5.543
   },
   "safra": {
-    "ultima_atualizacao": "2026-11-27T16:40:32",
+    "ultima_atualizacao": "2026-11-30T07:50:24",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-11-27",
+        "data": "2026-11-30",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-11-27",
+        "data": "2026-11-30",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -617,30 +617,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/graos/431773-federarroz-negocia-acordo-de-cooperacao-com-governo-do-rj-para-combater-fraudes-no-arroz.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Crédito para o arroz recua 37% e dificuldades financeiras podem reduzir investimentos na safra",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-19",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/431662-credito-para-o-arroz-recua-37-e-dificuldades-financeiras-podem-reduzir-investimentos-na-safra.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Arroz/Cepea: Exportações elevam preços de grãos de menor rendimento no RS",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/431564-arroz-cepea-exportacoes-elevam-precos-de-graos-de-menor-rendimento-no-rs.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Arroz recupera atraso e chega a 70,4% semeado; preço cai pela quinta semana no RS",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/431513-arroz-recupera-atraso-e-chega-a-70-4-semeado-preco-cai-pela-quinta-semana-no-rs.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -1212,7 +1188,16 @@
         }
       ],
       "variacao_mes_pct": 9.26,
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Feijão/Cepea: Oferta restrita sustenta alta do preto, que supera preço do carioca intermediário",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/feijao-e-graos-especiais/432135-feijao-cepea-oferta-restrita-sustenta-alta-do-preto-que-supera-preco-do-carioca-intermediario.html?utm_source=parceiros&utm_medium=rss"
+        }
+      ],
       "safra_noticias": [],
       "tendencia_curta": "alta",
       "tendencia_media": "alta",
@@ -1789,7 +1774,16 @@
         }
       ],
       "variacao_mes_pct": 11.4,
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Feijão/Cepea: Oferta restrita sustenta alta do preto, que supera preço do carioca intermediário",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/feijao-e-graos-especiais/432135-feijao-cepea-oferta-restrita-sustenta-alta-do-preto-que-supera-preco-do-carioca-intermediario.html?utm_source=parceiros&utm_medium=rss"
+        }
+      ],
       "safra_noticias": [],
       "tendencia_curta": "alta",
       "tendencia_media": "alta",
@@ -3013,6 +3007,46 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja/Cepea: Alta dos derivados melhora margem de esmagamento da indústria",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432137-soja-cepea-alta-dos-derivados-melhora-margem-de-esmagamento-da-industria.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja sobe em Chicago nesta 2ª feira, com altas generalizadas no complexo no último pregão de novembro",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432134-soja-sobe-em-chicago-nesta-2-feira-com-altas-generalizadas-no-complexo-no-ultimo-pregao-de-novembro.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Plantio de soja no Brasil avança para 89,43% da área, diz Pátria AgroNegócios",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-27",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432129-plantio-de-soja-no-brasil-avanca-para-8943-da-area-diz-patria-agronegocios.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Prêmio do farelo de soja argentino sobre brasileiro sinaliza impacto de regras da UE, diz bolsa",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-27",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432131-premio-do-farelo-de-soja-argentino-sobre-brasileiro-sinaliza-impacto-de-regras-da-ue-diz-bolsa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja sobe forte em Chicago nesta 6ª (27), mas tombo do dólar tira até R$ 5/sc dos preços no Brasil",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-27",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432122-soja-sobe-forte-em-chicago-nesta-6-27-mas-tombo-do-dolar-tira-ate-r-5-sc-dos-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja dispara mais de 25 pontos em Chicago, mas dólar desaba e limita ganhos no Brasil",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3035,46 +3069,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-27",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432063-brasil-bate-recorde-de-vendas-antecipadas-de-soja-com-quase-75-mi-de-toneladas-negociadas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Safra de soja do Brasil em 2026/27 deve cair 1,3%, prevê Agroconsult",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432058-safra-de-soja-do-brasil-em-202627-deve-cair-13-preve-agroconsult.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja perde R$ 3/sc nos portos na semana com recuo de mais de 1% do dólar",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432051-soja-perde-r-3-sc-nos-portos-na-semana-com-recuo-de-mais-de-1-do-dolar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Brasil já comercializou 38,1% da safra 2026/27 de soja, aponta StoneX",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432022-brasil-ja-comercializou-38-1-da-safra-2026-27-de-soja-aponta-stone-x.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Deral faz leve corte na previsão de safra de soja do Paraná; reduz colheita de trigo",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432005-deral-faz-leve-corte-na-previsao-de-safra-de-soja-do-parana-reduz-colheita-de-trigo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Farelo acumula alta de 14% em novembro e puxa avanço da soja em Chicago nesta 4ª feira (25)",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-25",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/431976-farelo-acumula-alta-de-14-em-novembro-e-puxa-avanco-da-soja-em-chicago-nesta-4-feira-25.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3690,38 +3684,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431776-usda-anuncia-venda-de-110-mil-toneladas-de-trigo-dos-eua-para-destinos-nao-revelados.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Colheita de trigo na Argentina avança com produtividade acima do esperado, diz bolsa",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-19",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431699-colheita-de-trigo-na-argentina-avanca-com-produtividade-acima-do-esperado-diz-bolsa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Trigo lidera perdas em Chicago com expectativas sobre reunião da APEC",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431633-trigo-lidera-perdas-em-chicago-com-expectativas-sobre-reuniao-da-apec.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Trigo despenca quase 4% em Chicago, pressionado por dólar forte e aversão ao risco nos mercados globais",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431602-trigo-despenca-quase-4-em-chicago-pressionado-por-dolar-forte-e-aversao-ao-risco-nos-mercados-globais.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Trigo sustenta alta de até 1,5% em Chicago com preocupações no Mar Negro; qualidade da safra brasileira segue no radar",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431545-trigo-sustenta-alta-de-ate-1-5-em-chicago-com-preocupacoes-no-mar-negro-qualidade-da-safra-brasileira-segue-no-radar.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4307,6 +4269,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café inicia semana com altas em NY e Londres e robusta se aproxima dos US$ 3 mil por tonelada",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432139-cafe-inicia-semana-com-altas-em-ny-e-londres-e-robusta-se-aproxima-dos-us-3-mil-por-tonelada.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café dispara em NY e Londres, mas tombo do dólar frente ao real pressiona preços no Brasil",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-27",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432117-cafe-dispara-em-ny-e-londres-mas-tombo-do-dolar-frente-ao-real-pressiona-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café robusta sobe mais de 2% em Londres, mas preços recuam em praças brasileiras",
           "tema": "Mercado",
           "impacto": "queda",
@@ -4353,22 +4331,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-25",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431903-cafe-amplia-baixas-em-ny-em-manha-de-aversao-ao-risco-nesta-4-feira-25.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café/Cepea: Dólar sustenta alta do arábica no Brasil; robusta segue em queda",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-25",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431901-cafe-cepea-dolar-sustenta-alta-do-arabica-no-brasil-robusta-segue-em-queda.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café cai mais de 2% em NY com boas perspectivas para safras de Brasil e Vietnã",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-24",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431878-cafe-cai-mais-de-2-em-ny-com-boas-perspectivas-para-safras-de-brasil-e-vietna.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4399,6 +4361,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-11-30",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-11-27",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4417,14 +4384,14 @@
           "data": "2026-11-24",
           "valor": 2.8113,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-11-23",
-          "valor": 2.8113,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-11-30",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-11-27",
           "valor": 2.7157,
