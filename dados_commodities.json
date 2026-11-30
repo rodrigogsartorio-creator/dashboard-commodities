@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-11-30T07:50:24",
+  "ultima_atualizacao": "2026-11-30T20:45:02",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.543,
-    "variacao_pct": -3.51,
-    "bid": 5.543,
-    "ask": 5.543
+    "valor": 5.5501,
+    "variacao_pct": 0.13,
+    "bid": 5.5501,
+    "ask": 5.5501
   },
   "safra": {
-    "ultima_atualizacao": "2026-11-30T07:50:24",
+    "ultima_atualizacao": "2026-11-30T20:45:02",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -2360,6 +2360,38 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar recua em Nova Iorque e Londres com expectativa de maior oferta brasileira",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432190-acucar-recua-em-nova-iorque-e-londres-com-expectativa-de-maior-oferta-brasileira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Moagem de cana no Centro-Sul deve bater recorde de 662 milhões de toneladas em 2027/28, estima StoneX",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432185-moagem-de-cana-no-centro-sul-deve-bater-recorde-de-662-milhoes-de-toneladas-em-2027-28-estima-stone-x.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Oferta mundial de açúcar encolhe, e déficit deve chegar a 2,4 milhões de toneladas, estima StoneX",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432176-oferta-mundial-de-acucar-encolhe-e-deficit-deve-chegar-a-2-4-milhoes-de-toneladas-estima-stone-x.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Nordeste exporta 909 mil t de açúcar em 2026 – Sudene",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-11-30",
+          "url": "https://safras.com.br/nordeste-exporta-909-mil-t-de-acucar-em-2026-sudene/"
+        },
+        {
           "titulo": "Açúcar fecha em alta nas bolsas com déficit global e problemas na oferta da Índia",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
@@ -2390,38 +2422,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-27",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432090-itau-bba-reduz-previsao-de-moagem-de-cana-no-centro-sul-em-2627-por-chuvas-excessivas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Mercado internacional de açúcar tem forte volatilidade em novembro com perspectiva de menor produção na Índia e preocupações climáticas",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-11-27",
-          "url": "https://safras.com.br/mercado-internacional-de-acucar-tem-forte-volatilidade-em-novembro-com-perspectiva-de-menor-producao-na-india-e-preocupacoes-climaticas/"
-        },
-        {
-          "titulo": "Nova tarifa dos EUA não deve afetar embarques de açúcar do Norte e Nordeste, diz NovaBio",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432047-ova-tarifa-dos-eua-nao-deve-afetar-embarques-de-acucar-do-norte-e-nordeste-diz-nova-bio.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Produção de açúcar da Índia deve cair 5,2% em 2026/27 e ampliar necessidade de importações",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432036-producao-de-acucar-da-india-deve-cair-5-2-em-2026-27-e-ampliar-necessidade-de-importacoes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Nova tarifa dos EUA pode elevar custo do açúcar brasileiro em mais de 200%, alerta UNICA",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432013-nova-tarifa-dos-eua-pode-elevar-custo-do-acucar-brasileiro-em-mais-de-200-alerta-unica.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -2435,14 +2435,7 @@
       "recomendacao": "aguardar",
       "suporte": 90.72,
       "resistencia": 131.21,
-      "red_flags": [
-        {
-          "tipo": "dolar",
-          "mensagem": "Dólar -3.51% no dia — pressão cambial sobre preços desta commodity",
-          "severidade": "media",
-          "impacto_tendencia": "queda"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "soja": {
@@ -3007,68 +3000,68 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
-          "titulo": "Soja/Cepea: Alta dos derivados melhora margem de esmagamento da indústria",
+          "titulo": "Soja perde força nos portos brasileiros e dólar será decisivo para os preços em dezembro; Chicago fecha em baixa",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432198-soja-perde-forca-nos-portos-brasileiros-e-dolar-sera-decisivo-para-os-precos-em-dezembro-chicago-fecha-em-baixa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja brasileira pode chegar à China US$ 72/t mais barata que a americana em março, aponta StoneX",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432188-soja-brasileira-pode-chegar-a-china-us-72-t-mais-barata-que-a-americana-em-marco-aponta-stone-x.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "AMSSOJA BRASIL destaca avanço do programa de certificação e anuncia diretoria eleita para 2027/2028",
           "tema": "Mercado",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432137-soja-cepea-alta-dos-derivados-melhora-margem-de-esmagamento-da-industria.html?utm_source=parceiros&utm_medium=rss"
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432186-amssoja-brasil-destaca-avanco-do-programa-de-certificacao-e-anuncia-diretoria-eleita-para-2027-2028.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Soja sobe em Chicago nesta 2ª feira, com altas generalizadas no complexo no último pregão de novembro",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432134-soja-sobe-em-chicago-nesta-2-feira-com-altas-generalizadas-no-complexo-no-ultimo-pregao-de-novembro.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Plantio de soja no Brasil avança para 89,43% da área, diz Pátria AgroNegócios",
+          "titulo": "Avanço da safra de soja 2026/27 exige atenção ao percevejo-marrom",
           "tema": "Safra",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432129-plantio-de-soja-no-brasil-avanca-para-8943-da-area-diz-patria-agronegocios.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432183-avanco-da-safra-de-soja-2026-27-exige-atencao-ao-percevejo-marrom.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Prêmio do farelo de soja argentino sobre brasileiro sinaliza impacto de regras da UE, diz bolsa",
-          "tema": "Mercado",
+          "titulo": "Soja vira e passa a cair em Chicago nesta 2ª feira, apesar de vendas milionárias dos EUA",
+          "tema": "Geopolítica",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432131-premio-do-farelo-de-soja-argentino-sobre-brasileiro-sinaliza-impacto-de-regras-da-ue-diz-bolsa.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432168-soja-vira-e-passa-a-cair-em-chicago-nesta-2-feira-apesar-de-vendas-milionarias-dos-eua.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Soja sobe forte em Chicago nesta 6ª (27), mas tombo do dólar tira até R$ 5/sc dos preços no Brasil",
-          "tema": "Câmbio",
+          "titulo": "USDA: EUA anunciam vendas de mais de 1 milhão de t de soja, com China em destaque",
+          "tema": "Geopolítica",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432122-soja-sobe-forte-em-chicago-nesta-6-27-mas-tombo-do-dolar-tira-ate-r-5-sc-dos-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432158-usda-eua-anunciam-vendas-de-mais-de-1-milhao-de-t-de-soja-com-china-em-destaque.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Soja dispara mais de 25 pontos em Chicago, mas dólar desaba e limita ganhos no Brasil",
-          "tema": "Câmbio",
+          "titulo": "AgResource reduz previsão de safra de soja do Brasil para 179 mi t",
+          "tema": "Safra",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432092-soja-dispara-mais-de-25-pontos-em-chicago-na-volta-dos-negocios-pos-feriado-de-acao-de-gracas.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432170-agresource-reduz-previsao-de-safra-de-soja-do-brasil-para-179-mi-t.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "USDA anuncia venda de 132 mil toneladas de soja para a Holanda",
-          "tema": "Câmbio",
+          "titulo": "AgRural: Com plantio de soja em 91% no Brasil, chuva no Sul inspira atenção",
+          "tema": "Clima",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432082-usda-anuncia-venda-de-132-mil-toneladas-de-soja-para-a-holanda.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Brasil bate recorde de vendas antecipadas de soja, com quase 75 mi de toneladas negociadas",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432063-brasil-bate-recorde-de-vendas-antecipadas-de-soja-com-quase-75-mi-de-toneladas-negociadas.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432145-ag-rural-com-plantio-de-soja-em-91-no-brasil-chuva-no-sul-inspira-atencao.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3082,14 +3075,7 @@
       "recomendacao": "aguardar",
       "suporte": 129.24,
       "resistencia": 162.02,
-      "red_flags": [
-        {
-          "tipo": "dolar",
-          "mensagem": "Dólar -3.51% no dia — pressão cambial sobre preços desta commodity",
-          "severidade": "media",
-          "impacto_tendencia": "queda"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "trigo": {
@@ -3697,14 +3683,7 @@
       "recomendacao": "aguardar",
       "suporte": 80.739,
       "resistencia": 94.6872,
-      "red_flags": [
-        {
-          "tipo": "dolar",
-          "mensagem": "Dólar -3.51% no dia — pressão cambial sobre preços desta commodity",
-          "severidade": "media",
-          "impacto_tendencia": "queda"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "cafe": {
@@ -4269,6 +4248,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café despenca mais de 800 pontos em NY e preços caem mais de 4% no Brasil nesta 2ª feira",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432195-cafe-despenca-mais-de-800-pontos-em-ny-e-precos-caem-mais-de-4-no-brasil-nesta-2-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café despenca mais de 2% em NY nesta 2ª feira e março/27 perde os 270 cents/lb",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-11-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432167-cafe-despenca-mais-de-2-em-ny-nesta-2-feira-e-marco-27-perde-os-270-cents-lb.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café inicia semana com altas em NY e Londres e robusta se aproxima dos US$ 3 mil por tonelada",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4315,22 +4310,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-25",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431942-cafe-especial-acoes-no-japao-podem-render-us-25-9-milhoes-ao-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café vira em NY, sobe mais de 3% e março supera os 270 cents/lb",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-25",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431933-cafe-vira-em-ny-sobe-mais-de-3-e-marco-supera-os-270-cents-lb.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café amplia baixas em NY em manhã de aversão ao risco nesta 4ª feira (25)",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-25",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431903-cafe-amplia-baixas-em-ny-em-manha-de-aversao-ao-risco-nesta-4-feira-25.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4344,14 +4323,7 @@
       "recomendacao": "aguardar",
       "suporte": 1427.63,
       "resistencia": 1826.58,
-      "red_flags": [
-        {
-          "tipo": "dolar",
-          "mensagem": "Dólar -3.51% no dia — pressão cambial sobre preços desta commodity",
-          "severidade": "media",
-          "impacto_tendencia": "queda"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "leite": {
