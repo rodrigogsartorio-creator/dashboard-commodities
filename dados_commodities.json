@@ -1,25 +1,25 @@
 {
-  "ultima_atualizacao": "2026-12-01T07:50:22",
+  "ultima_atualizacao": "2026-12-02T05:17:40",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.5501,
-    "variacao_pct": 0.13,
-    "bid": 5.5501,
-    "ask": 5.5501
+    "valor": 5.5686,
+    "variacao_pct": 0.33,
+    "bid": 5.5686,
+    "ask": 5.5686
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-01T07:50:22",
+    "ultima_atualizacao": "2026-12-02T05:17:40",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-01",
+        "data": "2026-12-02",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-01",
+        "data": "2026-12-02",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -2360,6 +2360,30 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Produção de açúcar do centro-sul mais que dobra na 1ª quinzena de novembro, aponta governo",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432280-producao-de-acucar-do-centro-sul-mais-que-dobra-na-1a-quinzena-de-novembro-aponta-governo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Açúcar recua em Nova Iorque e Londres com avanço da produção na Índia",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432262-acucar-recua-em-nova-iorque-e-londres-com-avanco-da-producao-na-india.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Chuvas levam usinas do Paraná a estender moagem de cana até o fim do ano, aponta Deral",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432254-chuvas-levam-usinas-do-parana-a-estender-moagem-de-cana-ate-o-fim-do-ano-aponta-deral.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Açúcar/Cepea: Oferta limitada pelas chuvas sustenta preços no mercado paulista",
           "tema": "Clima",
           "impacto": "neutro",
@@ -2392,36 +2416,12 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432176-oferta-mundial-de-acucar-encolhe-e-deficit-deve-chegar-a-2-4-milhoes-de-toneladas-estima-stone-x.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Nordeste exporta 909 mil t de açúcar em 2026 – Sudene",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-11-30",
-          "url": "https://safras.com.br/nordeste-exporta-909-mil-t-de-acucar-em-2026-sudene/"
-        },
-        {
           "titulo": "Açúcar fecha em alta nas bolsas com déficit global e problemas na oferta da Índia",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-27",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432115-acucar-fecha-em-alta-nas-bolsas-com-deficit-global-e-problemas-na-oferta-da-india.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Orplana alerta para reflexos de novas tarifas dos EUA sobre preços do açúcar e renda do produtor",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432112-orplana-alerta-para-reflexos-de-novas-tarifas-dos-eua-sobre-precos-do-acucar-e-renda-do-produtor.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Do laboratório ao canavial: ciência e experiência no campo se unem para construir o futuro da cana-de-açúcar",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432101-do-laboratorio-ao-canavial-ciencia-e-experiencia-no-campo-se-unem-para-construir-o-futuro-da-cana-de-acucar.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3000,6 +3000,38 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja inicia dezembro com boas altas em Chicago e dólar a R$ 5,59 dá suporte aos preços no Brasil",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432283-soja-inicia-dezembro-com-boas-altas-em-chicago-e-dolar-a-r-5-59-da-suporte-aos-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Importação de soja pela UE cai 8% no acumulado da safra, produto do Brasil amplia fatia",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432274-importacao-de-soja-pela-ue-cai-8-no-acumulado-da-safra-produto-do-brasil-amplia-fatia.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja reverte baixas e sobe mais de 10 pontos em Chicago com novas compras chinesas e força do óleo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432247-soja-reverte-baixas-e-sobe-mais-de-10-pontos-em-chicago-com-novas-compras-chinesas-e-forca-do-oleo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "EUA anunciam novas vendas de soja à China e somam mais de 1,2 milhão de toneladas negociadas em dois dias",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432246-eua-anunciam-novas-vendas-de-soja-a-china-e-somam-mais-de-1-2-milhao-de-toneladas-negociadas-em-dois-dias.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja inicia dezembro em baixa em Chicago, com perdas de até 7 pontos nesta 3ª feira",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3030,38 +3062,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-30",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432188-soja-brasileira-pode-chegar-a-china-us-72-t-mais-barata-que-a-americana-em-marco-aponta-stone-x.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "AMSSOJA BRASIL destaca avanço do programa de certificação e anuncia diretoria eleita para 2027/2028",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432186-amssoja-brasil-destaca-avanco-do-programa-de-certificacao-e-anuncia-diretoria-eleita-para-2027-2028.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Avanço da safra de soja 2026/27 exige atenção ao percevejo-marrom",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432183-avanco-da-safra-de-soja-2026-27-exige-atencao-ao-percevejo-marrom.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja vira e passa a cair em Chicago nesta 2ª feira, apesar de vendas milionárias dos EUA",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432168-soja-vira-e-passa-a-cair-em-chicago-nesta-2-feira-apesar-de-vendas-milionarias-dos-eua.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "USDA: EUA anunciam vendas de mais de 1 milhão de t de soja, com China em destaque",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432158-usda-eua-anunciam-vendas-de-mais-de-1-milhao-de-t-de-soja-com-china-em-destaque.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4272,6 +4272,30 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café: Bolsas de NY e Londres fecham 3ª feira com baixas intensas e pressionam preços no BR",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432284-cafe-bolsas-de-ny-e-londres-fecham-3-feira-com-baixas-intensas-e-pressionam-precos-no-br.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Melhor café especial canéfora do Brasil é vendido por US$ 700 o kg",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432270-melhor-cafe-especial-canefora-do-brasil-e-vendido-por-us-700-o-kg.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café amplia perdas em Nova York e arábica recua mais de 1% nesta 3ª",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-01",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432248-cafe-amplia-perdas-em-nova-york-e-arabica-recua-mais-de-1-nesta-3.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café tem 3ª feira (1) com robusta em recuperação e arábica cauteloso após forte queda em NY",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4310,38 +4334,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-27",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432117-cafe-dispara-em-ny-e-londres-mas-tombo-do-dolar-frente-ao-real-pressiona-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café robusta sobe mais de 2% em Londres, mas preços recuam em praças brasileiras",
-          "tema": "Mercado",
-          "impacto": "queda",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432048-cafe-robusta-sobe-mais-de-2-em-londres-mas-precos-recuam-em-pracas-brasileiras.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Preços do café no Vietnã continuam em queda devido à pressão da colheita",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432007-precos-do-cafe-no-vietna-continuam-em-queda-devido-a-pressao-da-colheita.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café sobe mais de 700 pontos em NY e impulsiona altas de até 2,3% no Brasil nesta 4ª",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-25",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/431970-cafe-sobe-mais-de-700-pontos-em-ny-e-impulsiona-altas-de-ate-2-3-no-brasil-nesta-4.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": -0.37,
-      "score_noticias": -0.12,
-      "score_combinado": -0.27,
+      "score_noticias": 0.0,
+      "score_combinado": -0.22,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -4356,6 +4356,11 @@
       "fonte_primaria": "CEPEA/CNA via NoticiasAgricolas",
       "status": "ok",
       "historico_5d": [
+        {
+          "data": "2026-12-02",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-01",
           "valor": 2.7157,
@@ -4375,14 +4380,14 @@
           "data": "2026-11-26",
           "valor": 2.7157,
           "variacao_pct": -3.4
-        },
-        {
-          "data": "2026-11-25",
-          "valor": 2.8113,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-02",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-01",
           "valor": 2.7157,
