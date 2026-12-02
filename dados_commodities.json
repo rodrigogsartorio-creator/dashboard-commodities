@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-02T05:17:40",
+  "ultima_atualizacao": "2026-12-02T07:50:25",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.5686,
@@ -8,7 +8,7 @@
     "ask": 5.5686
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-02T05:17:40",
+    "ultima_atualizacao": "2026-12-02T07:50:25",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -3000,6 +3000,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja avança em Chicago nesta 4ª feira e volta a se aproximar dos US$ 13 por bushel",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432287-soja-avanca-em-chicago-nesta-4-feira-e-volta-a-se-aproximar-dos-us-13-por-bushel.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja inicia dezembro com boas altas em Chicago e dólar a R$ 5,59 dá suporte aos preços no Brasil",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3054,14 +3062,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-30",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432198-soja-perde-forca-nos-portos-brasileiros-e-dolar-sera-decisivo-para-os-precos-em-dezembro-chicago-fecha-em-baixa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja brasileira pode chegar à China US$ 72/t mais barata que a americana em março, aponta StoneX",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432188-soja-brasileira-pode-chegar-a-china-us-72-t-mais-barata-que-a-americana-em-marco-aponta-stone-x.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
