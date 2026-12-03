@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-03T07:50:35",
+  "ultima_atualizacao": "2026-12-03T09:56:06",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.5912,
@@ -8,7 +8,7 @@
     "ask": 5.5912
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-03T07:50:35",
+    "ultima_atualizacao": "2026-12-03T09:56:06",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -3032,6 +3032,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Defesa Agropecuária de SP divulga mapa de monitoramento da Ferrugem-Asiática da Soja",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-03",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432395-defesa-agropecuaria-de-sp-divulga-mapa-de-monitoramento-da-ferrugem-asiatica-da-soja.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja mantém altas em Chicago nesta 5ª feira com força do farelo e mercado à espera do USDA",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3086,14 +3094,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-01",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432274-importacao-de-soja-pela-ue-cai-8-no-acumulado-da-safra-produto-do-brasil-amplia-fatia.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja reverte baixas e sobe mais de 10 pontos em Chicago com novas compras chinesas e força do óleo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-01",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432247-soja-reverte-baixas-e-sobe-mais-de-10-pontos-em-chicago-com-novas-compras-chinesas-e-forca-do-oleo.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -5005,6 +5005,14 @@
       ],
       "variacao_mes_pct": 2.31,
       "noticias": [
+        {
+          "titulo": "Preço do leite ao produtor cai 9,15% em dois meses no Brasil",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-03",
+          "url": "https://www.noticiasagricolas.com.br/noticias/leite/432398-preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
         {
           "titulo": "El Niño acende alerta na indústria leiteira com excesso de chuva e queda na produtividade",
           "tema": "Clima",
