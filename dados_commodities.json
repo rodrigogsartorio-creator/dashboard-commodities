@@ -1,25 +1,25 @@
 {
-  "ultima_atualizacao": "2026-12-02T07:50:25",
+  "ultima_atualizacao": "2026-12-03T07:50:35",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.5686,
-    "variacao_pct": 0.33,
-    "bid": 5.5686,
-    "ask": 5.5686
+    "valor": 5.5912,
+    "variacao_pct": 0.41,
+    "bid": 5.5912,
+    "ask": 5.5912
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-02T07:50:25",
+    "ultima_atualizacao": "2026-12-03T07:50:35",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-02",
+        "data": "2026-12-03",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-02",
+        "data": "2026-12-03",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -587,44 +587,76 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
-          "titulo": "Safra de arroz da Índia 2026/27 deve cair 2,3%, prevê ministro",
-          "tema": "Safra",
+          "titulo": "Indústrias de arroz de SC discutem desafios econômicos e impactos da reforma tributária para 2027",
+          "tema": "Mercado",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/432025-safra-de-arroz-da-india-202627-deve-cair-23-preve-ministro.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/graos/432353-industrias-de-arroz-de-sc-discutem-desafios-economicos-e-impactos-da-reforma-tributaria-para-2027.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Arroz/Cepea: Demanda externa sustenta preços de grãos de menor rendimento no RS",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
+          "titulo": "Arroz/Cepea: Preços recuam em novembro, mas seguem acima dos de 2025",
+          "tema": "Mercado",
+          "impacto": "queda",
           "fonte": "Notícias Agrícolas",
-          "data": "2026-11-25",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/431900-arroz-cepea-demanda-externa-sustenta-precos-de-graos-de-menor-rendimento-no-rs.html?utm_source=parceiros&utm_medium=rss"
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/graos/432291-arroz-cepea-precos-recuam-em-novembro-mas-seguem-acima-dos-de-2025.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Arroz: Demanda externa sustenta preços dos grãos de menor rendimento no RS",
-          "tema": "Oferta & Demanda",
+          "titulo": "Arroz: Preços caem em novembro, mas superam 2025",
+          "tema": "Mercado",
           "impacto": "neutro",
           "fonte": "SNA",
-          "data": "2026-11-25",
-          "url": "https://sna.agr.br/arroz-demanda-externa-sustenta-precos-dos-graos-de-menor-rendimento-no-rs/"
+          "data": "2026-12-02",
+          "url": "https://sna.agr.br/arroz-precos-caem-em-novembro-mas-superam-2025/"
         },
         {
-          "titulo": "Federarroz negocia acordo de cooperação com governo do RJ para combater fraudes no arroz",
-          "tema": "Geopolítica",
+          "titulo": "Relatórios semanais do USDA: sinais mistos para arroz, grãos não transgênicos e leguminosas",
+          "tema": "Câmbio",
           "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/431773-federarroz-negocia-acordo-de-cooperacao-com-governo-do-rj-para-combater-fraudes-no-arroz.html?utm_source=parceiros&utm_medium=rss"
+          "fonte": "Planeta Arroz",
+          "data": "2026-11-30",
+          "url": "https://planetaarroz.com.br/relatorios-semanais-do-usda-sinais-mistos-para-arroz-graos-nao-transgenicos-e-leguminosas/"
+        },
+        {
+          "titulo": "Cigarrinha ameaça produção de arroz em 313 municípios brasileiros",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-11-28",
+          "url": "https://planetaarroz.com.br/cigarrinha-ameaca-producao-de-arroz-em-313-municipios-brasileiros/"
+        },
+        {
+          "titulo": "Arroz em casca no RS cai até R$ 0,70 por saca na semana",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-11-28",
+          "url": "https://planetaarroz.com.br/arroz-em-casca-cai-ate-r-070-por-saca-na-semana/"
+        },
+        {
+          "titulo": "Produção de arroz na Índia deve cair pela primeira vez em dez anos",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-11-28",
+          "url": "https://planetaarroz.com.br/producao-de-arroz-na-india-deve-cair-pela-primeira-vez-em-dez-anos/"
+        },
+        {
+          "titulo": "Paraná estima perda de 20% no arroz irrigado",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-11-28",
+          "url": "https://planetaarroz.com.br/pr-safra-2026-27-deral-estima-perda-de-20-no-arroz-irrigado/"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.49,
-      "score_noticias": 0.0,
-      "score_combinado": -0.29,
+      "score_noticias": -0.12,
+      "score_combinado": -0.34,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.5% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 83.22) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
@@ -2360,6 +2392,22 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar fecha em queda após avanço de 39% na produção da Índia",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432360-acucar-fecha-em-queda-apos-avanco-de-39-na-producao-da-india.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Moagem de cana cresce para 32,67 mi t na 1ª quinzena de novembro – Mapa",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-02",
+          "url": "https://safras.com.br/moagem-de-cana-cresce-para-3267-mi-t-na-1a-quinzena-de-novembro-mapa/"
+        },
+        {
           "titulo": "Produção de açúcar do centro-sul mais que dobra na 1ª quinzena de novembro, aponta governo",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2406,22 +2454,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-30",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432185-moagem-de-cana-no-centro-sul-deve-bater-recorde-de-662-milhoes-de-toneladas-em-2027-28-estima-stone-x.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Oferta mundial de açúcar encolhe, e déficit deve chegar a 2,4 milhões de toneladas, estima StoneX",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432176-oferta-mundial-de-acucar-encolhe-e-deficit-deve-chegar-a-2-4-milhoes-de-toneladas-estima-stone-x.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar fecha em alta nas bolsas com déficit global e problemas na oferta da Índia",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432115-acucar-fecha-em-alta-nas-bolsas-com-deficit-global-e-problemas-na-oferta-da-india.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3000,6 +3032,38 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja mantém altas em Chicago nesta 5ª feira com força do farelo e mercado à espera do USDA",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-03",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432384-soja-mantem-altas-em-chicago-nesta-5-feira-com-forca-do-farelo-e-mercado-a-espera-do-usda.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja ganha R$ 1 por saca nos portos brasileiros, com Chicago em alta e vendas antecipadas superando 75 mi de t",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432369-soja-ganha-r-1-por-saca-nos-portos-brasileiros-com-chicago-em-alta-e-vendas-antecipadas-superando-75-mi-de-t.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja amplia altas em Chicago, sobe mais de 13 pontos e óleo lidera ganhos nesta 4ª",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432325-soja-amplia-altas-em-chicago-sobe-mais-de-13-pontos-e-oleo-lidera-ganhos-nesta-4.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Como o atraso na revisão de silos e armazéns gera prejuízos na colheita da soja",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432318-como-o-atraso-na-revisao-de-silos-e-armazens-gera-prejuizos-na-colheita-da-soja.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja avança em Chicago nesta 4ª feira e volta a se aproximar dos US$ 13 por bushel",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3030,38 +3094,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-01",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432247-soja-reverte-baixas-e-sobe-mais-de-10-pontos-em-chicago-com-novas-compras-chinesas-e-forca-do-oleo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "EUA anunciam novas vendas de soja à China e somam mais de 1,2 milhão de toneladas negociadas em dois dias",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-01",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432246-eua-anunciam-novas-vendas-de-soja-a-china-e-somam-mais-de-1-2-milhao-de-toneladas-negociadas-em-dois-dias.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja inicia dezembro em baixa em Chicago, com perdas de até 7 pontos nesta 3ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-01",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432208-soja-inicia-dezembro-em-baixa-em-chicago-com-perdas-de-ate-7-pontos-nesta-3-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Importação de soja pelo Brasil em 2026 atinge maior patamar em 23 anos, apontam dados",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432207-importacao-de-soja-pelo-brasil-em-2026-atinge-maior-patamar-em-23-anos-apontam-dados.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja perde força nos portos brasileiros e dólar será decisivo para os preços em dezembro; Chicago fecha em baixa",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432198-soja-perde-forca-nos-portos-brasileiros-e-dolar-sera-decisivo-para-os-precos-em-dezembro-chicago-fecha-em-baixa.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3640,6 +3672,22 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "Guerra no Mar Negro ameaça retirar 12,5 milhões de toneladas de trigo do comércio mundial",
+          "tema": "Geopolítica",
+          "impacto": "alta",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-03",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432377-guerra-no-mar-negro-ameaca-retirar-12-5-milhoes-de-toneladas-de-trigo-do-comercio-mundial.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Escalada dos ataques no Mar Negro impulsiona trigo em Chicago e acende alerta sobre oferta mundial de grãos",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432331-escalada-dos-ataques-no-mar-negro-impulsiona-trigo-em-chicago-e-acende-alerta-sobre-oferta-mundial-de-graos.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Trigo/Cepea: Importações ganham espaço e limitam altas dos preços domésticos",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3686,28 +3734,29 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431798-importacoes-de-trigo-aceleram-em-novembro-e-volume-fica-59-acima-de-2025.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "USDA anuncia venda de 110 mil toneladas de trigo dos EUA para destinos não revelados",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/431776-usda-anuncia-venda-de-110-mil-toneladas-de-trigo-dos-eua-para-destinos-nao-revelados.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.0,
-      "score_combinado": -0.05,
+      "score_noticias": 0.12,
+      "score_combinado": 0.0,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 80.739,
       "resistencia": 94.6872,
-      "red_flags": [],
+      "red_flags": [
+        {
+          "tipo": "evento_externo",
+          "mensagem": "Evento externo detectado: Guerra no Mar Negro ameaça retirar 12,5 milhões de toneladas de trigo do comércio mundial",
+          "severidade": "media",
+          "impacto_tendencia": "alta",
+          "fonte": "Notícias Agrícolas",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432377-guerra-no-mar-negro-ameaca-retirar-12-5-milhoes-de-toneladas-de-trigo-do-comercio-mundial.html?utm_source=parceiros&utm_medium=rss"
+        }
+      ],
       "insight_gerado_por": "regras"
     },
     "cafe": {
@@ -4272,68 +4321,68 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café: Arábica estende ganhos em NY nesta 5ª feira, enquanto robusta segue pressionado em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-03",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432385-cafe-arabica-estende-ganhos-em-ny-nesta-5-feira-enquanto-robusta-segue-pressionado-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Colômbia começará a plantar café Fronterra em altitudes mais baixas",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432378-colombia-comecara-a-plantar-cafe-fronterra-em-altitudes-mais-baixas.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café fecha 4ª em alta em NY e Londres, com recuperação das bolsas sustentando preços no BR",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432374-cafe-fecha-4-em-alta-em-ny-e-londres-com-recuperacao-das-bolsas-sustentando-precos-no-br.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café ensaia recuperação em NY e Londres nesta 4ª feira, mas avanço dos estoques limita reação",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432330-cafe-ensaia-recuperacao-em-ny-e-londres-nesta-4-feira-mas-avanco-dos-estoques-limita-reacao.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Brasil amplia exportações de robusta em 72,5% e acirra disputa com Vietnã pelo mercado mundial de café",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432324-brasil-amplia-exportacoes-de-robusta-em-72-5-e-acirra-disputa-com-vietna-pelo-mercado-mundial-de-cafe.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café/Cepea: Arábica avança com suporte do dólar; robusta atinge menor valor real desde 2024",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432292-cafe-cepea-arabica-avanca-com-suporte-do-dolar-robusta-atinge-menor-valor-real-desde-2024.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica sobe em NY nesta 4ª, enquanto robusta segue pressionado em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-02",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432288-cafe-arabica-sobe-em-ny-nesta-4-enquanto-robusta-segue-pressionado-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café: Bolsas de NY e Londres fecham 3ª feira com baixas intensas e pressionam preços no BR",
           "tema": "Mercado",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-01",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432284-cafe-bolsas-de-ny-e-londres-fecham-3-feira-com-baixas-intensas-e-pressionam-precos-no-br.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Melhor café especial canéfora do Brasil é vendido por US$ 700 o kg",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-01",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432270-melhor-cafe-especial-canefora-do-brasil-e-vendido-por-us-700-o-kg.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café amplia perdas em Nova York e arábica recua mais de 1% nesta 3ª",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-01",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432248-cafe-amplia-perdas-em-nova-york-e-arabica-recua-mais-de-1-nesta-3.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café tem 3ª feira (1) com robusta em recuperação e arábica cauteloso após forte queda em NY",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-01",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432213-cafe-tem-3-feira-1-com-robusta-em-recuperacao-e-arabica-cauteloso-apos-forte-queda-em-ny.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café despenca mais de 800 pontos em NY e preços caem mais de 4% no Brasil nesta 2ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432195-cafe-despenca-mais-de-800-pontos-em-ny-e-precos-caem-mais-de-4-no-brasil-nesta-2-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café despenca mais de 2% em NY nesta 2ª feira e março/27 perde os 270 cents/lb",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432167-cafe-despenca-mais-de-2-em-ny-nesta-2-feira-e-marco-27-perde-os-270-cents-lb.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café inicia semana com altas em NY e Londres e robusta se aproxima dos US$ 3 mil por tonelada",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-30",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432139-cafe-inicia-semana-com-altas-em-ny-e-londres-e-robusta-se-aproxima-dos-us-3-mil-por-tonelada.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café dispara em NY e Londres, mas tombo do dólar frente ao real pressiona preços no Brasil",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-27",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432117-cafe-dispara-em-ny-e-londres-mas-tombo-do-dolar-frente-ao-real-pressiona-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4357,6 +4406,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-03",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-02",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4375,14 +4429,14 @@
           "data": "2026-11-27",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-11-26",
-          "valor": 2.7157,
-          "variacao_pct": -3.4
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-03",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-02",
           "valor": 2.7157,
