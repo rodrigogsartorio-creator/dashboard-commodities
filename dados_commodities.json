@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-04T16:28:32",
+  "ultima_atualizacao": "2026-12-07T07:50:21",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6934,
@@ -8,18 +8,18 @@
     "ask": 5.6934
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-04T16:28:32",
+    "ultima_atualizacao": "2026-12-07T07:50:21",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-04",
+        "data": "2026-12-07",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-04",
+        "data": "2026-12-07",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -1221,6 +1221,14 @@
       ],
       "variacao_mes_pct": 9.26,
       "noticias": [
+        {
+          "titulo": "Feijão/Cepea: Preços do carioca avançam em todas as regiões acompanhadas pelo Cepea",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-07",
+          "url": "https://www.noticiasagricolas.com.br/noticias/feijao-e-graos-especiais/432552-feijao-cepea-precos-do-carioca-avancam-em-todas-as-regioes-acompanhadas-pelo-cepea.html?utm_source=parceiros&utm_medium=rss"
+        },
         {
           "titulo": "Feijão/Cepea: Oferta restrita sustenta alta do preto, que supera preço do carioca intermediário",
           "tema": "Oferta & Demanda",
@@ -3039,6 +3047,38 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja/Cepea: Dólar cai e pressiona cotações; semeadura avança no Brasil",
+          "tema": "Câmbio",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-07",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432555-soja-cepea-dolar-cai-e-pressiona-cotacoes-semeadura-avanca-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja inicia semana em baixa em Chicago, pressionada pelas perdas de mais de 1,5% do óleo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-07",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432553-soja-inicia-semana-em-baixa-em-chicago-pressionada-pelas-perdas-de-mais-de-1-5-do-oleo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja ganha até R$ 5 por saca nos portos brasileiros na semana e comercialização da nova safra bate recorde em volume",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-04",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432546-soja-ganha-ate-r-5-por-saca-nos-portos-brasileiros-na-semana-e-comercializacao-da-nova-safra-bate-recorde-em-volume.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Exportações de soja do Brasil recuam em novembro, mas preços sobem 12,7% e receita cresce",
+          "tema": "Mercado",
+          "impacto": "alta",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-04",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432529-brasil-exporta-menos-soja-em-novembro-mas-precos-sobem-12-7-e-receita-cresce.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja mantém baixas em Chicago, apesar de novas compras chinesas; óleo lidera perdas do complexo",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3069,38 +3109,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-03",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432467-safra-de-soja-esta-adiantada-no-rs-mas-escassez-de-chuva-pode-causar-algum-replantio-ao-sul.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja fecha com forte baixa em Chicago nesta 5ª, mas disparada do dólar amortece pressão no BR",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432457-soja-fecha-com-forte-baixa-em-chicago-nesta-5-mas-disparada-do-dolar-amortece-pressao-no-br.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja vira para o negativo em Chicago e perde mais de 10 pts, apesar de novas compras chinesas",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432435-soja-vira-para-o-negativo-em-chicago-e-perde-mais-de-10-pts-apesar-de-novas-compras-chinesas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "China compra mais 259 mil toneladas de soja dos EUA e aquisições na semana beiram 1 milhão de toneladas",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432409-china-compra-mais-259-mil-toneladas-de-soja-dos-eua-e-aquisicoes-na-semana-beiram-1-milhao-de-toneladas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja recua 272 mil hectares no Paraná e em São Paulo, mas segue crescendo em Roraima e Amapá, mostra mapeamento da Serasa Experian",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432400-soja-recua-272-mil-hectares-no-parana-e-em-sao-paulo-mas-segue-crescendo-em-roraima-e-amapa-mostra-mapeamento-da-serasa-experian.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3109,7 +3117,7 @@
       "score_preco": 0.24,
       "score_noticias": 0.12,
       "score_combinado": 0.19,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Notícias com sinais mistos — monitorar de perto.</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 129.24,
@@ -3686,6 +3694,14 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "Com quebra de safra, Brasil amplia importações de trigo em 53% em novembro e gastos disparam 80%",
+          "tema": "Safra",
+          "impacto": "alta",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-04",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432530-com-quebra-de-safra-brasil-amplia-importacoes-de-trigo-em-53-em-novembro-e-gastos-disparam-80.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Redução do calado no Porto de Antonina acende alerta para o abastecimento de trigo no Paraná",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
@@ -3740,22 +3756,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-11-30",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432206-australia-eleva-previsao-de-safra-de-trigo-em-2-mi-t.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Safra de trigo do Paraná será a menor em 20 anos; soja também sofre com chuva excessiva",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-26",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432015-safra-de-trigo-do-parana-sera-a-menor-em-20-anos-soja-tambem-sofre-com-chuva-excessiva.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.12,
-      "score_combinado": 0.0,
+      "score_noticias": 0.25,
+      "score_combinado": 0.05,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
@@ -4341,6 +4349,30 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café começa semana em baixa nas bolsas internacionais e robusta perde mais de 1% em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-07",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432557-cafe-comeca-semana-em-baixa-nas-bolsas-internacionais-e-robusta-perde-mais-de-1-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Exportações de café do Vietnã devem atingir recorde com aumento da produção, diz USDA",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-04",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432545-exportacoes-de-cafe-do-vietna-devem-atingir-recorde-com-aumento-da-producao-diz-usda.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café encerra semana em baixa nas bolsas internacionais e arábica perde até R$ 44 por saca no Brasil",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-04",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432541-cafe-encerra-semana-em-baixa-nas-bolsas-internacionais-e-arabica-perde-ate-r-44-por-saca-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café amplia baixas em Nova York e arábica perde mais de 1% nos principais vencimentos",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4379,30 +4411,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-03",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432454-recuperacao-da-producao-global-de-cafe-reduz-pressao-sobre-a-oferta-e-amplia-recomposicao-de-estoques.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café dispara quase 3% em NY nesta 5ª feira e arábica retoma os US$ 2,70 por libra-peso",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432428-cafe-dispara-quase-3-em-ny-nesta-5-feira-e-arabica-retoma-os-us-2-70-por-libra-peso.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Preços do café no Vietnã se recuperam; exportação em novembro cresce 15%",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432420-precos-do-cafe-no-vietna-se-recuperam-exportacao-em-novembro-cresce-15.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café: Arábica estende ganhos em NY nesta 5ª feira, enquanto robusta segue pressionado em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432385-cafe-arabica-estende-ganhos-em-ny-nesta-5-feira-enquanto-robusta-segue-pressionado-em-londres.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4433,6 +4441,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-07",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-04",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4451,14 +4464,14 @@
           "data": "2026-12-01",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-11-30",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-07",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-04",
           "valor": 2.7157,
@@ -5044,14 +5057,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-03",
           "url": "https://www.noticiasagricolas.com.br/noticias/leite/432398-preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-no-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "El Niño acende alerta na indústria leiteira com excesso de chuva e queda na produtividade",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-11-24",
-          "url": "https://www.noticiasagricolas.com.br/noticias/leite/431854-el-nino-acende-alerta-na-industria-leiteira-com-excesso-de-chuva-e-queda-na-produtividade.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
