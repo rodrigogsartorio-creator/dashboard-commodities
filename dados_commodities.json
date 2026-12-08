@@ -1,25 +1,25 @@
 {
-  "ultima_atualizacao": "2026-12-07T21:04:44",
+  "ultima_atualizacao": "2026-12-08T07:50:26",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6706,
-    "variacao_pct": -0.4,
-    "bid": 5.6706,
-    "ask": 5.6706
+    "valor": null,
+    "variacao_pct": null,
+    "bid": null,
+    "ask": null
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-07T21:04:44",
+    "ultima_atualizacao": "2026-12-08T07:50:26",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-07",
+        "data": "2026-12-08",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-07",
+        "data": "2026-12-08",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -2400,6 +2400,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar/Cepea: Oferta restrita sustenta alta dos preços no mercado paulista",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-08",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432642-acucar-cepea-oferta-restrita-sustenta-alta-dos-precos-no-mercado-paulista.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Açúcar fecha em queda com avanço da produção na Índia",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2454,14 +2462,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-03",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432444-el-nino-ameaca-safra-de-cana-em-pernambuco-e-pode-provocar-quebra-de-17-5.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar fecha em queda após avanço de 39% na produção da Índia",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-02",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432360-acucar-fecha-em-queda-apos-avanco-de-39-na-producao-da-india.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3040,6 +3040,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja tem leves baixas em Chicago nesta 3ª feira, com mercado atento à demanda e à safra sul-americana",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-08",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432638-soja-tem-leves-baixas-em-chicago-nesta-3-feira-com-mercado-atento-a-demanda-e-a-safra-sul-americana.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Imea eleva previsão de safra de soja 26/27 de MT para 50,14 mi t",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3094,22 +3102,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-07",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432571-ag-rural-plantio-de-soja-alcanca-94-com-mt-promissor-e-atencao-no-sul-e-no-matopiba.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja/Cepea: Dólar cai e pressiona cotações; semeadura avança no Brasil",
-          "tema": "Câmbio",
-          "impacto": "queda",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432555-soja-cepea-dolar-cai-e-pressiona-cotacoes-semeadura-avanca-no-brasil.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.24,
-      "score_noticias": -0.12,
-      "score_combinado": 0.09,
+      "score_noticias": 0.0,
+      "score_combinado": 0.14,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -4329,6 +4329,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café recua mais de 1% em NY e Londres nesta 3ª feira, com oferta global no radar",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-08",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432643-cafe-recua-mais-de-1-em-ny-e-londres-nesta-3-feira-com-oferta-global-no-radar.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café robusta despenca mais de 3% em Londres com perspectiva de safras recordes e arábica volta a recuar em NY",
           "tema": "Safra",
           "impacto": "neutro",
@@ -4383,14 +4391,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-03",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432464-cafe-arabica-sobe-quase-2-em-ny-e-disparada-do-dolar-impulsiona-precos-no-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Marcos Matos assume presidência executiva do Cecafé",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432456-marcos-matos-assume-presidencia-executiva-do-cecafe.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4414,6 +4414,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-08",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-07",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4432,14 +4437,14 @@
           "data": "2026-12-02",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-01",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-08",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-07",
           "valor": 2.7157,
