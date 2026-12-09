@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-08T19:06:23",
+  "ultima_atualizacao": "2026-12-09T07:50:25",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.7726,
@@ -8,18 +8,18 @@
     "ask": 5.7726
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-08T19:06:23",
+    "ultima_atualizacao": "2026-12-09T07:50:25",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-08",
+        "data": "2026-12-09",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-08",
+        "data": "2026-12-09",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -3047,6 +3047,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja estende altas em Chicago nesta 4ª feira, com decisões sobre juros e novo USDA no radar",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-09",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432716-soja-estende-altas-em-chicago-nesta-4-feira-com-decisoes-sobre-juros-e-novo-usda-no-radar.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja: Março e abril podem ter os piores preços de 2027, com pressão de até R$ 10 por saca, alerta Brandalizze",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-09",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432714-soja-marco-e-abril-podem-ter-os-piores-precos-de-2027-com-pressao-de-ate-r-10-por-saca-alerta-brandalizze.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja volta aos R$ 170 nos portos com alta do dólar e reação em Chicago; novas oportunidades de venda podem surgir",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3093,22 +3109,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-08",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432638-soja-tem-leves-baixas-em-chicago-nesta-3-feira-com-mercado-atento-a-demanda-e-a-safra-sul-americana.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Imea eleva previsão de safra de soja 26/27 de MT para 50,14 mi t",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432627-imea-eleva-previsao-de-safra-de-soja-2627-de-mt-para-5014-mi-t.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Óleo de soja despenca mais de 3% em Chicago e pressiona grão; farelo reverte baixas e fecha em alta",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432621-oleo-de-soja-despenca-mais-de-3-em-chicago-e-pressiona-grao-farelo-reverte-baixas-e-fecha-em-alta.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4349,6 +4349,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café/Cepea: Setor segue atento ao clima e ao enchimento de grãos",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-09",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432719-cafe-cepea-setor-segue-atento-ao-clima-e-ao-enchimento-de-graos.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café sobe nas bolsas internacionais nesta 4ª feira e robusta recupera parte das fortes perdas recentes",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-09",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432717-cafe-sobe-nas-bolsas-internacionais-nesta-4-feira-e-robusta-recupera-parte-das-fortes-perdas-recentes.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café: Robusta despenca mais de 2% em Londres; arábica avança e supera os US$ 2,70/lb em NY",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4395,22 +4411,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-07",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432557-cafe-comeca-semana-em-baixa-nas-bolsas-internacionais-e-robusta-perde-mais-de-1-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Exportações de café do Vietnã devem atingir recorde com aumento da produção, diz USDA",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-04",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432545-exportacoes-de-cafe-do-vietna-devem-atingir-recorde-com-aumento-da-producao-diz-usda.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café encerra semana em baixa nas bolsas internacionais e arábica perde até R$ 44 por saca no Brasil",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-04",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432541-cafe-encerra-semana-em-baixa-nas-bolsas-internacionais-e-arabica-perde-ate-r-44-por-saca-no-brasil.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4441,6 +4441,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-09",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-08",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4459,14 +4464,14 @@
           "data": "2026-12-03",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-02",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-09",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-08",
           "valor": 2.7157,
