@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-09T22:08:13",
+  "ultima_atualizacao": "2026-12-10T07:50:19",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6853,
@@ -8,18 +8,18 @@
     "ask": 5.6853
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-09T22:08:13",
+    "ultima_atualizacao": "2026-12-10T07:50:19",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-09",
+        "data": "2026-12-10",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-09",
+        "data": "2026-12-10",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -4441,6 +4441,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-10",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-09",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4459,14 +4464,14 @@
           "data": "2026-12-04",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-03",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-10",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-09",
           "valor": 2.7157,
@@ -5058,7 +5063,7 @@
           "variacao_pct": null
         }
       ],
-      "variacao_mes_pct": 2.31,
+      "variacao_mes_pct": -3.4,
       "noticias": [
         {
           "titulo": "Importações brasileiras de lácteos disparam no início de dezembro e compras de leite e derivados mais que dobram",
@@ -5079,12 +5084,12 @@
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
-      "tendencia_media": "alta",
+      "tendencia_media": "queda",
       "score_preco": 0.0,
       "score_noticias": 0.0,
       "score_combinado": 0.0,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.0% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 2.49) e resistência (R$ 2.81).</li></ul>",
-      "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
+      "insight_medio_prazo": "<ul class='insight-list'><li>Tendência de queda no médio prazo (90-360 dias).</li><li>Negocie contratos e evite fixar preços altos por longos períodos.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 2.4884,
       "resistencia": 2.8113,
