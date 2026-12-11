@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-11T00:55:29",
+  "ultima_atualizacao": "2026-12-11T07:50:24",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.7344,
@@ -8,8 +8,21 @@
     "ask": 5.7344
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-11T00:55:29",
-    "noticias": []
+    "ultima_atualizacao": "2026-12-11T07:50:24",
+    "noticias": [
+      {
+        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-11",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      },
+      {
+        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-11",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      }
+    ]
   },
   "commodities": {
     "arroz": {
@@ -3010,6 +3023,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja recua em Chicago nesta 6ª feira em ajustes pós-USDA, mas alta do farelo limita perdas",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432885-soja-recua-em-chicago-nesta-6-feira-em-ajustes-pos-usda-mas-alta-do-farelo-limita-perdas.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja perde força após USDA, mas fecha em alta em Chicago; dólar dispara 1,62% no Brasil",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3064,14 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-09",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432716-soja-estende-altas-em-chicago-nesta-4-feira-com-decisoes-sobre-juros-e-novo-usda-no-radar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja: Março e abril podem ter os piores preços de 2027, com pressão de até R$ 10 por saca, alerta Brandalizze",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432714-soja-marco-e-abril-podem-ter-os-piores-precos-de-2027-com-pressao-de-ate-r-10-por-saca-alerta-brandalizze.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4299,6 +4312,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica sobe mais de 1% em NY nesta 6ª feira, enquanto robusta recua em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432893-cafe-arabica-sobe-mais-de-1-em-ny-nesta-6-feira-enquanto-robusta-recua-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica recupera perdas e fecha com leves altas em NY, mas robusta recua mais de 1% em Londres",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4353,14 +4374,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-09",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432756-cafe-sobe-mais-de-2-nas-bolsas-de-nova-york-e-londres-dolar-em-queda-contribui.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café/Cepea: Setor segue atento ao clima e ao enchimento de grãos",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432719-cafe-cepea-setor-segue-atento-ao-clima-e-ao-enchimento-de-graos.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
