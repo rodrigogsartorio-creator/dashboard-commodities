@@ -1,25 +1,25 @@
 {
-  "ultima_atualizacao": "2026-12-11T07:50:24",
+  "ultima_atualizacao": "2026-12-12T00:46:31",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.7344,
-    "variacao_pct": 0.86,
-    "bid": 5.7344,
-    "ask": 5.7344
+    "valor": 5.7407,
+    "variacao_pct": 0.11,
+    "bid": 5.7407,
+    "ask": 5.7407
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-11T07:50:24",
+    "ultima_atualizacao": "2026-12-12T00:46:31",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-11",
+        "data": "2026-12-12",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-11",
+        "data": "2026-12-12",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "IRGA homenageará Darci Zanetti por mais de 30 anos de contribuição à pesquisa do arroz",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-11",
+          "url": "https://planetaarroz.com.br/irga-homenageara-darci-zanetti-por-mais-de-30-anos-de-contribuicao-a-pesquisa-do-arroz/"
+        },
+        {
           "titulo": "USDA estima safra beneficiada de arroz da Índia em 144 mi de t em 2026/27",
           "tema": "Safra",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-08",
           "url": "https://planetaarroz.com.br/area-de-arroz-no-rs-sera-11-menor-que-na-safra-passada/"
-        },
-        {
-          "titulo": "Índia dita o preço mundial do arroz, mas o RS joga em outro campo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-08",
-          "url": "https://planetaarroz.com.br/india-dita-o-preco-mundial-do-arroz-mas-o-rs-joga-em-outro-campo/"
         }
       ],
       "safra_noticias": [],
@@ -2383,6 +2383,22 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar fecha em alta em Nova York e Londres após recuperação das mínimas do dia",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432941-acucar-fecha-em-alta-em-nova-york-e-londres-apos-recuperacao-das-minimas-do-dia.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Line-up aponta exportação de 2,78 mi t de açúcar",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-11",
+          "url": "https://safras.com.br/line-up-aponta-exportacao-de-278-mi-t-de-acucar/"
+        },
+        {
           "titulo": "Produção indiana surpreende e açúcar volta a operar próximo das mínimas de duas semanas",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2407,14 +2423,6 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432853-senado-aprova-aumento-de-15-para-25-anos-na-protecao-de-novas-variedades-de-cana-de-acucar.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Açúcar fecha em baixa em NY pressionado pela valorização do dólar",
-          "tema": "Câmbio",
-          "impacto": "alta",
-          "fonte": "SAFRAS",
-          "data": "2026-12-10",
-          "url": "https://safras.com.br/acucar-fecha-em-baixa-em-ny-pressionado-pela-valorizacao-do-dolar/"
-        },
-        {
           "titulo": "Açúcar fecha em alta nas bolsas internacionais com dólar mais fraco, apesar do avanço da produção na Índia",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2437,22 +2445,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-09",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432751-governo-da-india-espera-producao-de-acucar-superior-a-prevista-pela-industria-dizem-fontes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Mercado do açúcar sente pressão da oferta global e fecha mais um pregão em baixa",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-08",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432699-mercado-do-acucar-sente-pressao-da-oferta-global-e-fecha-mais-um-pregao-em-baixa.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.4,
-      "score_noticias": 0.12,
-      "score_combinado": 0.29,
+      "score_noticias": 0.0,
+      "score_combinado": 0.24,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+1.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 131.21) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -3023,6 +3023,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja volta a cair em Chicago com tombo do óleo e perda de força do farelo; preços recuam também nos portos brasileiros",
+          "tema": "Oferta & Demanda",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432947-soja-volta-a-cair-em-chicago-com-tombo-do-oleo-e-perda-de-forca-do-farelo-precos-recuam-tambem-nos-portos-brasileiros.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja inverte sinal e sobe em Chicago com força do farelo e novas compras chinesas; óleo recua",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432928-soja-inverte-sinal-e-sobe-em-chicago-com-forca-do-farelo-e-novas-compras-chinesas-oleo-recua.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja recua em Chicago nesta 6ª feira em ajustes pós-USDA, mas alta do farelo limita perdas",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3069,30 +3085,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-09",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432753-soja-intensifica-altas-em-chicago-sobe-mais-de-10-pontos-e-janeiro-se-aproxima-dos-us-12-80-bushel.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "USDA: China compra mais 132 mil toneladas de soja dos EUA nesta 4ª feira (9)",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432752-china-compra-mais-132-mil-toneladas-de-soja-dos-eua-nesta-4-feira-9.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja estende altas em Chicago nesta 4ª feira, com decisões sobre juros e novo USDA no radar",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432716-soja-estende-altas-em-chicago-nesta-4-feira-com-decisoes-sobre-juros-e-novo-usda-no-radar.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.24,
-      "score_noticias": 0.0,
-      "score_combinado": 0.14,
+      "score_noticias": -0.12,
+      "score_combinado": 0.09,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -3663,6 +3663,14 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "Plantio de trigo na Índia está atrasado, enquanto área de canola atinge nível recorde",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432922-plantio-de-trigo-na-india-esta-atrasado-enquanto-area-de-canola-atinge-nivel-recorde.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "USDA corta safra de trigo do Brasil em quase 14%, eleva importações e amplia produção argentina",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3717,23 +3725,15 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-03",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432455-bolsa-eleva-previsao-de-safra-de-trigo-da-argentina.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Guerra no Mar Negro ameaça retirar 12,5 milhões de toneladas de trigo do comércio mundial",
-          "tema": "Geopolítica",
-          "impacto": "alta",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-03",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432377-guerra-no-mar-negro-ameaca-retirar-12-5-milhoes-de-toneladas-de-trigo-do-comercio-mundial.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.38,
-      "score_combinado": 0.11,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Fatores de pressão de alta nas notícias: Argus prevê safra de trigo da Ucrânia no menor nível desde a primeira colhe; Com quebra de safra, Brasil amplia importações de trigo em 53% em novembro .</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
+      "score_noticias": 0.25,
+      "score_combinado": 0.05,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 80.739,
@@ -4312,6 +4312,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café robusta despenca mais de 4% em Londres, arábica recua em NY e baixas chegam ao mercado físico brasileiro",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432945-cafe-robusta-despenca-mais-de-4-em-londres-arabica-recua-em-ny-e-baixas-chegam-ao-mercado-fisico-brasileiro.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica devolve altas e robusta despenca mais de 3% em Londres nesta 6ª feira",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-11",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432931-cafe-arabica-devolve-altas-e-robusta-despenca-mais-de-3-em-londres-nesta-6-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica sobe mais de 1% em NY nesta 6ª feira, enquanto robusta recua em Londres",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4358,30 +4374,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-09",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432781-brasil-exporta-4-4-milhoes-de-sacas-de-cafe-em-novembro.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café sobe forte em NY e Londres com perspectiva de novas compras dos fundos;",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432780-cafe-sobe-forte-em-ny-e-londres-com-perspectiva-de-novas-compras-dos-fundos.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café sobe mais de 2% nas bolsas de Nova York e Londres; dólar em queda contribui",
-          "tema": "Câmbio",
-          "impacto": "queda",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432756-cafe-sobe-mais-de-2-nas-bolsas-de-nova-york-e-londres-dolar-em-queda-contribui.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": -0.37,
-      "score_noticias": -0.12,
-      "score_combinado": -0.27,
+      "score_noticias": 0.0,
+      "score_combinado": -0.22,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
