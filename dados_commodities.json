@@ -1,25 +1,25 @@
 {
-  "ultima_atualizacao": "2026-12-14T07:50:22",
+  "ultima_atualizacao": "2026-12-15T05:01:10",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": null,
-    "variacao_pct": null,
-    "bid": null,
-    "ask": null
+    "valor": 5.7686,
+    "variacao_pct": 0.49,
+    "bid": 5.7686,
+    "ask": 5.7686
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-14T07:50:22",
+    "ultima_atualizacao": "2026-12-15T05:01:10",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-14",
+        "data": "2026-12-15",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-14",
+        "data": "2026-12-15",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Honduras tenta recuperar produção de arroz, mas seca e importações afetam setor",
+          "tema": "Clima",
+          "impacto": "alta",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-14",
+          "url": "https://planetaarroz.com.br/honduras-tenta-recuperar-producao-de-arroz-mas-seca-e-importacoes-afetam-setor/"
+        },
+        {
           "titulo": "Dólar forte e Chicago firme ampliam paridade, mas mercado interno de arroz segue travado",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -641,28 +649,29 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-08",
           "url": "https://planetaarroz.com.br/nem-os-860-mil-hectares-area-com-arroz-pode-ficar-ainda-menor-no-rs/"
-        },
-        {
-          "titulo": "Epagri vai iniciar pesquisa sobre variedade de arroz consumida no Catar para ampliar exportações",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-08",
-          "url": "https://planetaarroz.com.br/epagri-vai-iniciar-pesquisa-sobre-variedade-de-arroz-consumida-no-catar-para-ampliar-exportacoes/"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.49,
-      "score_noticias": 0.0,
-      "score_combinado": -0.29,
+      "score_noticias": 0.12,
+      "score_combinado": -0.24,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.5% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 83.22) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 58.98,
       "resistencia": 83.22,
-      "red_flags": [],
+      "red_flags": [
+        {
+          "tipo": "evento_externo",
+          "mensagem": "Evento externo detectado: Honduras tenta recuperar produção de arroz, mas seca e importações afetam setor",
+          "severidade": "media",
+          "impacto_tendencia": "alta",
+          "fonte": "Planeta Arroz",
+          "url": "https://planetaarroz.com.br/honduras-tenta-recuperar-producao-de-arroz-mas-seca-e-importacoes-afetam-setor/"
+        }
+      ],
       "insight_gerado_por": "regras"
     },
     "feijao_carioca": {
@@ -2383,20 +2392,28 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar fecha em alta em após Índia liberar importações sem tarifa",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433026-acucar-fecha-em-alta-em-apos-india-liberar-importacoes-sem-tarifa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Açúcar sobe em NY após Índia prorrogar prazo e retirar limite de importações",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-14",
+          "url": "https://safras.com.br/acucar-sobe-em-ny-apos-india-prorrogar-prazo-e-retirar-limite-de-importacoes/"
+        },
+        {
           "titulo": "Açúcar fecha em alta em Nova York e Londres após recuperação das mínimas do dia",
           "tema": "Mercado",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-11",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432941-acucar-fecha-em-alta-em-nova-york-e-londres-apos-recuperacao-das-minimas-do-dia.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Line-up aponta exportação de 2,78 mi t de açúcar",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-11",
-          "url": "https://safras.com.br/line-up-aponta-exportacao-de-278-mi-t-de-acucar/"
         },
         {
           "titulo": "Produção indiana surpreende e açúcar volta a operar próximo das mínimas de duas semanas",
@@ -2437,14 +2454,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-09",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432767-orplana-cobra-apoio-a-canavicultura-do-centro-sul-apos-aprovacao-de-subsidio-para-o-nordeste.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Governo da Índia espera produção de açúcar superior à prevista pela indústria, dizem fontes",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432751-governo-da-india-espera-producao-de-acucar-superior-a-prevista-pela-industria-dizem-fontes.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3023,6 +3032,46 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Vendas de soja de MT estão adiantadas e superam 50% da safra prevista em 2026/27, diz Imea",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433040-vendas-de-soja-de-mt-estao-adiantadas-e-superam-50-da-safra-prevista-em-202627-diz-imea.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja perde mais de 10 pontos em Chicago, mas dólar e prêmios levam preços a R$ 170/sc nos portos brasileiros",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433033-soja-perde-mais-de-10-pontos-em-chicago-mas-dolar-e-premios-levam-precos-a-r-170-sc-nos-portos-brasileiros.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Semeadura da soja avança e alcança mais de 95% da área prevista no Cerrado baiano",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433021-semeadura-da-soja-avanca-e-alcanca-mais-de-95-da-area-prevista-no-cerrado-baiano.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Exportações de soja do Brasil ganham ritmo em dezembro e embarques de farelos mantêm forte avanço",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433010-exportacoes-de-soja-do-brasil-ganham-ritmo-em-dezembro-e-embarques-de-farelos-mantem-forte-avanco.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja intensifica baixas em Chicago com colheita mais próxima no Brasil e pressão sobre os prêmios",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433002-soja-intensifica-baixas-em-chicago-com-colheita-mais-proxima-no-brasil-e-pressao-sobre-os-premios.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja/Cepea: Exportações de farelo atingem recorde",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3045,46 +3094,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-11",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432947-soja-volta-a-cair-em-chicago-com-tombo-do-oleo-e-perda-de-forca-do-farelo-precos-recuam-tambem-nos-portos-brasileiros.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja inverte sinal e sobe em Chicago com força do farelo e novas compras chinesas; óleo recua",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-11",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432928-soja-inverte-sinal-e-sobe-em-chicago-com-forca-do-farelo-e-novas-compras-chinesas-oleo-recua.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja recua em Chicago nesta 6ª feira em ajustes pós-USDA, mas alta do farelo limita perdas",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-11",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432885-soja-recua-em-chicago-nesta-6-feira-em-ajustes-pos-usda-mas-alta-do-farelo-limita-perdas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja perde força após USDA, mas fecha em alta em Chicago; dólar dispara 1,62% no Brasil",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432869-soja-perde-forca-apos-usda-mas-fecha-em-alta-em-chicago-dolar-dispara-1-62-no-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja intensifica altas em Chicago, supera US$ 12,80 e tem óleo subindo mais de 2% antes do USDA",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432841-soja-intensifica-altas-em-chicago-supera-us-12-80-e-tem-oleo-subindo-mais-de-2-antes-do-usda.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja sobe em Chicago nesta 5ª, com apoio dos derivados e mercado à espera do USDA",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432797-soja-sobe-em-chicago-nesta-5-com-apoio-dos-derivados-e-mercado-a-espera-do-usda.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3663,6 +3672,14 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "BR importa 237 mil t de trigo em dezembro; preço médio 11% superior ao de 2025",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433011-br-importa-237-mil-t-de-trigo-em-dezembro-preco-medio-11-superior-ao-de-2025.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Plantio de trigo na Índia está atrasado, enquanto área de canola atinge nível recorde",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3701,23 +3718,15 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-07",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432596-argus-preve-safra-de-trigo-da-ucrania-no-menor-nivel-desde-a-primeira-colheita-apos-o-inicio-da-guerra.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Com quebra de safra, Brasil amplia importações de trigo em 53% em novembro e gastos disparam 80%",
-          "tema": "Safra",
-          "impacto": "alta",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-04",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432530-com-quebra-de-safra-brasil-amplia-importacoes-de-trigo-em-53-em-novembro-e-gastos-disparam-80.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.33,
-      "score_combinado": 0.09,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Fatores de pressão de alta nas notícias: Argus prevê safra de trigo da Ucrânia no menor nível desde a primeira colhe; Com quebra de safra, Brasil amplia importações de trigo em 53% em novembro .</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
+      "score_noticias": 0.17,
+      "score_combinado": 0.02,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 80.739,
@@ -4296,6 +4305,30 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café não sustenta recuperação e fecha em baixa nas bolsas internacionais com chuvas no Brasil e avanço dos estoques",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433029-cafe-nao-sustenta-recuperacao-e-fecha-em-baixa-nas-bolsas-internacionais-com-chuvas-no-brasil-e-avanco-dos-estoques.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café perde força nas bolsas internacionais, arábica passa a recuar em NY e robusta limita altas em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433003-cafe-perde-forca-nas-bolsas-internacionais-arabica-passa-a-recuar-em-ny-e-robusta-limita-altas-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café robusta sobe quase 2% em Londres e arábica ensaia recuperação em NY nesta 2ª feira",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-14",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432969-cafe-robusta-sobe-quase-2-em-londres-e-arabica-ensaia-recuperacao-em-ny-nesta-2-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café robusta despenca mais de 4% em Londres, arábica recua em NY e baixas chegam ao mercado físico brasileiro",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4334,30 +4367,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-10",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432876-exportacoes-mundiais-de-cafe-verde-atingem-recorde-na-safra-202526-diz-oic.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café intensifica baixas em Nova York e perdas se aproximam de 2% nesta 5ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432847-cafe-intensifica-baixas-em-nova-york-e-perdas-se-aproximam-de-2-nesta-5-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café volta a recuar nas bolsas internacionais e robusta perde mais de 1,5% em Londres nesta 5ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432803-cafe-volta-a-recuar-nas-bolsas-internacionais-e-robusta-perde-mais-de-1-5-em-londres-nesta-5-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Cecafé: Brasil exporta 4,4 milhões de sacas de café em novembro",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432781-brasil-exporta-4-4-milhoes-de-sacas-de-cafe-em-novembro.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4381,6 +4390,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-15",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-14",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4399,14 +4413,14 @@
           "data": "2026-12-09",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-08",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-15",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-14",
           "valor": 2.7157,
