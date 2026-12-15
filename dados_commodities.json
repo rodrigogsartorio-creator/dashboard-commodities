@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-15T05:01:10",
+  "ultima_atualizacao": "2026-12-15T07:50:30",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.7686,
-    "variacao_pct": 0.49,
-    "bid": 5.7686,
-    "ask": 5.7686
+    "valor": null,
+    "variacao_pct": null,
+    "bid": null,
+    "ask": null
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-15T05:01:10",
+    "ultima_atualizacao": "2026-12-15T07:50:30",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -3032,6 +3032,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja amplia perdas em Chicago nesta 3ª, com pressão do farelo e mercado à espera de Conab e NOPA",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433046-soja-amplia-perdas-em-chicago-nesta-3-com-pressao-do-farelo-e-mercado-a-espera-de-conab-e-nopa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Colheita da soja começa antes do Natal em MT e pode atingir recorde de 5% da área ainda em dezembro",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433039-colheita-da-soja-comeca-antes-do-natal-em-mt-e-pode-atingir-recorde-de-5-da-area-ainda-em-dezembro.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Vendas de soja de MT estão adiantadas e superam 50% da safra prevista em 2026/27, diz Imea",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3078,30 +3094,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-14",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/432963-soja-cepea-exportacoes-de-farelo-atingem-recorde.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja inicia semana com leves baixas em Chicago, pressionada pelo farelo e de olho na demanda chinesa",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432959-soja-inicia-semana-com-leves-baixas-em-chicago-pressionada-pelo-farelo-e-de-olho-na-demanda-chinesa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja volta a cair em Chicago com tombo do óleo e perda de força do farelo; preços recuam também nos portos brasileiros",
-          "tema": "Oferta & Demanda",
-          "impacto": "queda",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-11",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432947-soja-volta-a-cair-em-chicago-com-tombo-do-oleo-e-perda-de-forca-do-farelo-precos-recuam-tambem-nos-portos-brasileiros.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.24,
-      "score_noticias": -0.12,
-      "score_combinado": 0.09,
+      "score_noticias": 0.0,
+      "score_combinado": 0.14,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -3672,6 +3672,14 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "Trigo/Cepea: Redução da safra brasileira amplia necessidade de importações",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433044-trigo-cepea-reducao-da-safra-brasileira-amplia-necessidade-de-importacoes.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "BR importa 237 mil t de trigo em dezembro; preço médio 11% superior ao de 2025",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3724,8 +3732,8 @@
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.17,
-      "score_combinado": 0.02,
+      "score_noticias": 0.14,
+      "score_combinado": 0.01,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
