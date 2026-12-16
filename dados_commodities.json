@@ -1,25 +1,25 @@
 {
-  "ultima_atualizacao": "2026-12-15T07:50:30",
+  "ultima_atualizacao": "2026-12-16T01:52:31",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": null,
-    "variacao_pct": null,
-    "bid": null,
-    "ask": null
+    "valor": 5.7868,
+    "variacao_pct": 0.32,
+    "bid": 5.7868,
+    "ask": 5.7868
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-15T07:50:30",
+    "ultima_atualizacao": "2026-12-16T01:52:31",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-15",
+        "data": "2026-12-16",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-15",
+        "data": "2026-12-16",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -587,6 +587,38 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Federarroz prevê mercado de arroz mais equilibrado em 2027, mas alerta para dívidas e desafios",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433077-federarroz-preve-mercado-de-arroz-mais-equilibrado-em-2027-mas-alerta-para-dividas-e-desafios.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Mercado do arroz tem mudança de cenário nas exportações",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-15",
+          "url": "https://planetaarroz.com.br/mercado-do-arroz-tem-mudanca-de-cenario-nas-exportacoes/"
+        },
+        {
+          "titulo": "Produção e beneficiamento de arroz em Japuranã fortalece economia regional",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-15",
+          "url": "https://planetaarroz.com.br/producao-e-beneficiamento-de-arroz-em-japurana-fortalece-economia-regional/"
+        },
+        {
+          "titulo": "Edição gênica avança no Brasil com aval para linhagens de arroz",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-15",
+          "url": "https://planetaarroz.com.br/edicao-genica-avanca-no-brasil-com-aval-para-linhagens-de-arroz/"
+        },
+        {
           "titulo": "Honduras tenta recuperar produção de arroz, mas seca e importações afetam setor",
           "tema": "Clima",
           "impacto": "alta",
@@ -617,38 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-09",
           "url": "https://planetaarroz.com.br/usda-estima-safra-beneficiada-de-arroz-da-india-em-144-mi-de-t-em-2026-27/"
-        },
-        {
-          "titulo": "Cultivares da Embrapa lideram lavouras de arroz no país",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-09",
-          "url": "https://planetaarroz.com.br/cultivares-da-embrapa-lideram-lavouras-de-arroz-no-pais/"
-        },
-        {
-          "titulo": "Embarques de arroz atingem maior volume em 11 anos",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-09",
-          "url": "https://planetaarroz.com.br/embarques-de-arroz-atingem-maior-volume-em-11-anos/"
-        },
-        {
-          "titulo": "IRGA apresenta Dia de Campo Estadual 2027 com foco na rentabilidade da lavoura arrozeira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-09",
-          "url": "https://planetaarroz.com.br/irga-apresenta-dia-de-campo-estadual-2027-com-foco-na-rentabilidade-da-lavoura-arrozeira/"
-        },
-        {
-          "titulo": "Nem os 860 mil hectares? Área com arroz pode ficar ainda menor no RS",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-08",
-          "url": "https://planetaarroz.com.br/nem-os-860-mil-hectares-area-com-arroz-pode-ficar-ainda-menor-no-rs/"
         }
       ],
       "safra_noticias": [],
@@ -2392,20 +2392,44 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar recua mais de 2% em Nova Iorque com avanço da produção brasileira no radar",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433097-acucar-recua-mais-de-2-em-nova-iorque-com-avanco-da-producao-brasileira-no-radar.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Sem limite e sem tarifa: Índia libera importação de açúcar bruto até julho de 2027",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433094-sem-limite-e-sem-tarifa-india-libera-importacao-de-acucar-bruto-ate-julho-de-2027.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Açúcar/Cepea: Estoques reduzidos de cristal de melhor qualidade sustentam preços",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433051-acucar-cepea-estoques-reduzidos-de-cristal-de-melhor-qualidade-sustentam-precos.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Açúcar cai em NY diante de fortes números de produção no Brasil e Índia",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-15",
+          "url": "https://safras.com.br/acucar-cai-em-ny-diante-de-fortes-numeros-de-producao-no-brasil-e-india/"
+        },
+        {
           "titulo": "Açúcar fecha em alta em após Índia liberar importações sem tarifa",
           "tema": "Mercado",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-14",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433026-acucar-fecha-em-alta-em-apos-india-liberar-importacoes-sem-tarifa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar sobe em NY após Índia prorrogar prazo e retirar limite de importações",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-14",
-          "url": "https://safras.com.br/acucar-sobe-em-ny-apos-india-prorrogar-prazo-e-retirar-limite-de-importacoes/"
         },
         {
           "titulo": "Açúcar fecha em alta em Nova York e Londres após recuperação das mínimas do dia",
@@ -2430,30 +2454,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-10",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432854-novas-cultivares-de-cana-e-especies-florestais-terao-mais-tempo-de-direito-de-protecao.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Senado aprova aumento de 15 para 25 anos na proteção de novas variedades de cana-de-açúcar",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432853-senado-aprova-aumento-de-15-para-25-anos-na-protecao-de-novas-variedades-de-cana-de-acucar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar fecha em alta nas bolsas internacionais com dólar mais fraco, apesar do avanço da produção na Índia",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432772-acucar-fecha-em-alta-nas-bolsas-internacionais-com-dolar-mais-fraco-apesar-do-avanco-da-producao-na-india.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "ORPLANA cobra apoio à canavicultura do Centro-Sul após aprovação de subsídio para o Nordeste",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-09",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432767-orplana-cobra-apoio-a-canavicultura-do-centro-sul-apos-aprovacao-de-subsidio-para-o-nordeste.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3032,6 +3032,30 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja perde até 15 pts em Chicago com tombo do óleo; no BR, fretes disparam e colheita começa em MT",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433112-soja-perde-ate-15-pts-em-chicago-com-tombo-do-oleo-no-br-fretes-disparam-e-colheita-comeca-em-mt.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja perde mais de 16 pts em Chicago; estoques de óleo acima do esperado pela NOPA pressionam",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433085-soja-perde-mais-de-16-pts-em-chicago-estoques-de-oleo-acima-do-esperado-pela-nopa-pressionam.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "NOPA: Esmagamento de soja nos EUA é o 3º maior da história; estoques de óleo superam todas as expectativas",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433084-nopa-esmagamento-de-soja-nos-eua-e-o-3-maior-da-historia-estoques-de-oleo-superam-todas-as-expectativas.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja amplia perdas em Chicago nesta 3ª, com pressão do farelo e mercado à espera de Conab e NOPA",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3070,30 +3094,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-14",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433021-semeadura-da-soja-avanca-e-alcanca-mais-de-95-da-area-prevista-no-cerrado-baiano.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Exportações de soja do Brasil ganham ritmo em dezembro e embarques de farelos mantêm forte avanço",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433010-exportacoes-de-soja-do-brasil-ganham-ritmo-em-dezembro-e-embarques-de-farelos-mantem-forte-avanco.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja intensifica baixas em Chicago com colheita mais próxima no Brasil e pressão sobre os prêmios",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433002-soja-intensifica-baixas-em-chicago-com-colheita-mais-proxima-no-brasil-e-pressao-sobre-os-premios.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja/Cepea: Exportações de farelo atingem recorde",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/432963-soja-cepea-exportacoes-de-farelo-atingem-recorde.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4313,6 +4313,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café volta a subir nas bolsas internacionais, com reversão em Londres e recompras de posições em Nova York",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433106-cafe-volta-a-subir-nas-bolsas-internacionais-com-reversao-em-londres-e-recompras-de-posicoes-em-nova-york.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café segue volátil, arábica sobe mais de 1% em NY e robusta amplia perdas em Londres nesta 3ª",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-15",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433049-cafe-segue-volatil-arabica-sobe-mais-de-1-em-ny-e-robusta-amplia-perdas-em-londres-nesta-3.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café não sustenta recuperação e fecha em baixa nas bolsas internacionais com chuvas no Brasil e avanço dos estoques",
           "tema": "Clima",
           "impacto": "neutro",
@@ -4359,22 +4375,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-11",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432893-cafe-arabica-sobe-mais-de-1-em-ny-nesta-6-feira-enquanto-robusta-recua-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica recupera perdas e fecha com leves altas em NY, mas robusta recua mais de 1% em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432872-cafe-arabica-recupera-perdas-e-fecha-com-leves-altas-em-ny-mas-robusta-recua-mais-de-1-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Exportações mundiais de café verde atingem recorde na safra 2025/26, diz OIC",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432876-exportacoes-mundiais-de-cafe-verde-atingem-recorde-na-safra-202526-diz-oic.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4398,6 +4398,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-16",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-15",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4416,14 +4421,14 @@
           "data": "2026-12-10",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-09",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-16",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-15",
           "valor": 2.7157,
