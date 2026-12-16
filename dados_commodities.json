@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-16T01:52:31",
+  "ultima_atualizacao": "2026-12-16T07:50:17",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.7868,
@@ -8,7 +8,7 @@
     "ask": 5.7868
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-16T01:52:31",
+    "ultima_atualizacao": "2026-12-16T07:50:17",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -3032,6 +3032,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja busca estabilidade em Chicago nesta 4ª, com recuperação do óleo e novas baixas do farelo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-16",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433117-soja-busca-estabilidade-em-chicago-nesta-4-com-recuperacao-do-oleo-e-novas-baixas-do-farelo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja perde até 15 pts em Chicago com tombo do óleo; no BR, fretes disparam e colheita começa em MT",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3086,14 +3094,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-14",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433033-soja-perde-mais-de-10-pontos-em-chicago-mas-dolar-e-premios-levam-precos-a-r-170-sc-nos-portos-brasileiros.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Semeadura da soja avança e alcança mais de 95% da área prevista no Cerrado baiano",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433021-semeadura-da-soja-avanca-e-alcanca-mais-de-95-da-area-prevista-no-cerrado-baiano.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
