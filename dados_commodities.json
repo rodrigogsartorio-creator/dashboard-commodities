@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-17T07:50:30",
+  "ultima_atualizacao": "2026-12-17T13:58:01",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.7691,
-    "variacao_pct": -0.31,
-    "bid": 5.7691,
-    "ask": 5.7691
+    "valor": 5.7256,
+    "variacao_pct": -0.75,
+    "bid": 5.7256,
+    "ask": 5.7256
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-17T07:50:30",
+    "ultima_atualizacao": "2026-12-17T13:58:01",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "“Será muito difícil o preço do arroz não subir no ano que vem”; entenda a fala do economista da Farsul",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-17",
+          "url": "https://planetaarroz.com.br/sera-muito-dificil-o-preco-do-arroz-nao-subir-no-ano-que-vem-entenda-a-fala-do-economista-da-farsul/"
+        },
+        {
           "titulo": "Arroz/Cepea: Média semanal dos preços é a menor desde setembro",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-15",
           "url": "https://planetaarroz.com.br/producao-e-beneficiamento-de-arroz-em-japurana-fortalece-economia-regional/"
-        },
-        {
-          "titulo": "Edição gênica avança no Brasil com aval para linhagens de arroz",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-15",
-          "url": "https://planetaarroz.com.br/edicao-genica-avanca-no-brasil-com-aval-para-linhagens-de-arroz/"
         }
       ],
       "safra_noticias": [],
@@ -3023,6 +3023,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja avança em Chicago nesta 5ª feira com óleo subindo mais de 2% e forte alta do petróleo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433228-soja-avanca-em-chicago-nesta-5-feira-com-oleo-subindo-mais-de-2-e-forte-alta-do-petroleo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja sobe em Chicago nesta 5ª feira, com óleo avançando quase 2% e novas altas do petróleo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433201-soja-sobe-em-chicago-nesta-5-feira-com-oleo-avancando-quase-2-e-novas-altas-do-petroleo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Enquanto a genética da soja evolui, novos desafios surgem nas lavouras e exigem avanços nas pesquisas",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3069,22 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-16",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433117-soja-busca-estabilidade-em-chicago-nesta-4-com-recuperacao-do-oleo-e-novas-baixas-do-farelo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja perde até 15 pts em Chicago com tombo do óleo; no BR, fretes disparam e colheita começa em MT",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433112-soja-perde-ate-15-pts-em-chicago-com-tombo-do-oleo-no-br-fretes-disparam-e-colheita-comeca-em-mt.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja perde mais de 16 pts em Chicago; estoques de óleo acima do esperado pela NOPA pressionam",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433085-soja-perde-mais-de-16-pts-em-chicago-estoques-de-oleo-acima-do-esperado-pela-nopa-pressionam.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4312,6 +4312,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica sustenta altas de mais de 1% em NY, enquanto robusta avança timidamente",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433231-cafe-arabica-sustenta-altas-de-mais-de-1-em-ny-enquanto-robusta-avanca-timidamente.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica sobe mais de 1% em NY nesta 5ª feira, e robusta também busca recuperação em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433205-cafe-arabica-sobe-mais-de-1-em-ny-nesta-5-feira-e-robusta-tambem-busca-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Safra de café do Brasil cairá em 27/28 com recuo acentuado no arábica, prevê Sucafina",
           "tema": "Safra",
           "impacto": "neutro",
@@ -4358,22 +4374,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-16",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433123-cafe-arabica-cai-mais-de-2-em-ny-nesta-4-feira-enquanto-robusta-busca-estabilidade-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café/Cepea: Exportações recuam, mas volume é o terceiro maior para novembro",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433122-cafe-cepea-exportacoes-recuam-mas-volume-e-o-terceiro-maior-para-novembro.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café volta a subir nas bolsas internacionais, com reversão em Londres e recompras de posições em Nova York",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433106-cafe-volta-a-subir-nas-bolsas-internacionais-com-reversao-em-londres-e-recompras-de-posicoes-em-nova-york.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
