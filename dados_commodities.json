@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-16T17:03:22",
+  "ultima_atualizacao": "2026-12-17T07:50:30",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.7691,
@@ -8,18 +8,18 @@
     "ask": 5.7691
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-16T17:03:22",
+    "ultima_atualizacao": "2026-12-17T07:50:30",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-16",
+        "data": "2026-12-17",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-16",
+        "data": "2026-12-17",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -595,6 +595,22 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/graos/433121-arroz-cepea-media-semanal-dos-precos-e-a-menor-desde-setembro.html?utm_source=parceiros&utm_medium=rss"
         },
         {
+          "titulo": "Arroz brasileiro é mais de 20% barato que o dos EUA",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-16",
+          "url": "https://planetaarroz.com.br/arroz-brasileiro-e-mais-de-20-barato-que-o-dos-eua/"
+        },
+        {
+          "titulo": "Estoques de arroz e trigo da Índia atingem máximas com aumento das compras do governo",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-16",
+          "url": "https://planetaarroz.com.br/estoques-de-arroz-e-trigo-da-india-atingem-maximas-com-aumento-das-compras-do-governo/"
+        },
+        {
           "titulo": "Federarroz prevê mercado de arroz mais equilibrado em 2027, mas alerta para dívidas e desafios",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -633,45 +649,20 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-15",
           "url": "https://planetaarroz.com.br/edicao-genica-avanca-no-brasil-com-aval-para-linhagens-de-arroz/"
-        },
-        {
-          "titulo": "Honduras tenta recuperar produção de arroz, mas seca e importações afetam setor",
-          "tema": "Clima",
-          "impacto": "alta",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-14",
-          "url": "https://planetaarroz.com.br/honduras-tenta-recuperar-producao-de-arroz-mas-seca-e-importacoes-afetam-setor/"
-        },
-        {
-          "titulo": "Dólar forte e Chicago firme ampliam paridade, mas mercado interno de arroz segue travado",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-12",
-          "url": "https://planetaarroz.com.br/dolar-forte-e-chicago-firme-ampliam-paridade-mas-mercado-interno-de-arroz-segue-travado/"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.49,
-      "score_noticias": 0.12,
-      "score_combinado": -0.24,
+      "score_noticias": 0.0,
+      "score_combinado": -0.29,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.5% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 83.22) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 58.98,
       "resistencia": 83.22,
-      "red_flags": [
-        {
-          "tipo": "evento_externo",
-          "mensagem": "Evento externo detectado: Honduras tenta recuperar produção de arroz, mas seca e importações afetam setor",
-          "severidade": "media",
-          "impacto_tendencia": "alta",
-          "fonte": "Planeta Arroz",
-          "url": "https://planetaarroz.com.br/honduras-tenta-recuperar-producao-de-arroz-mas-seca-e-importacoes-afetam-setor/"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "feijao_carioca": {
@@ -3032,6 +3023,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Enquanto a genética da soja evolui, novos desafios surgem nas lavouras e exigem avanços nas pesquisas",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433174-enquanto-a-genetica-da-soja-evolui-novos-desafios-surgem-nas-lavouras-e-exigem-avancos-nas-pesquisas.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja perde força em Chicago com queda do farelo, dólar forte e deterioração das margens de esmagamento",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-16",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433186-soja-perde-forca-em-chicago-com-queda-do-farelo-dolar-forte-e-deterioracao-das-margens-de-esmagamento.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Importador europeu de soja do Brasil deveria remunerar custos da EUDR, diz presidente da Abiove",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3078,22 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-15",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433085-soja-perde-mais-de-16-pts-em-chicago-estoques-de-oleo-acima-do-esperado-pela-nopa-pressionam.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "NOPA: Esmagamento de soja nos EUA é o 3º maior da história; estoques de óleo superam todas as expectativas",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433084-nopa-esmagamento-de-soja-nos-eua-e-o-3-maior-da-historia-estoques-de-oleo-superam-todas-as-expectativas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja amplia perdas em Chicago nesta 3ª, com pressão do farelo e mercado à espera de Conab e NOPA",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433046-soja-amplia-perdas-em-chicago-nesta-3-com-pressao-do-farelo-e-mercado-a-espera-de-conab-e-nopa.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4321,6 +4312,30 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Safra de café do Brasil cairá em 27/28 com recuo acentuado no arábica, prevê Sucafina",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-16",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433196-safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "USDA eleva safra mundial de café para recorde de 191,6 milhões de sacas, mas reduz projeção de estoques finais",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-16",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433189-usda-eleva-safra-mundial-de-cafe-para-recorde-de-191-6-milhoes-de-sacas-mas-reduz-projecao-de-estoques-finais.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica recupera perdas e fecha perto da estabilidade em NY; robusta sobe mais de 1% em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-16",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433185-cafe-arabica-recupera-perdas-e-fecha-perto-da-estabilidade-em-ny-robusta-sobe-mais-de-1-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café: Mundo caminha para 2º ano de superávit, mas estoques mal distribuídos e juros elevados mantêm vulnerabilidade",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -4359,30 +4374,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-15",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433106-cafe-volta-a-subir-nas-bolsas-internacionais-com-reversao-em-londres-e-recompras-de-posicoes-em-nova-york.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café segue volátil, arábica sobe mais de 1% em NY e robusta amplia perdas em Londres nesta 3ª",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433049-cafe-segue-volatil-arabica-sobe-mais-de-1-em-ny-e-robusta-amplia-perdas-em-londres-nesta-3.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café não sustenta recuperação e fecha em baixa nas bolsas internacionais com chuvas no Brasil e avanço dos estoques",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433029-cafe-nao-sustenta-recuperacao-e-fecha-em-baixa-nas-bolsas-internacionais-com-chuvas-no-brasil-e-avanco-dos-estoques.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café perde força nas bolsas internacionais, arábica passa a recuar em NY e robusta limita altas em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433003-cafe-perde-forca-nas-bolsas-internacionais-arabica-passa-a-recuar-em-ny-e-robusta-limita-altas-em-londres.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4406,6 +4397,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-17",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-16",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4424,14 +4420,14 @@
           "data": "2026-12-11",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-10",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-17",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-16",
           "valor": 2.7157,
