@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-17T13:58:01",
+  "ultima_atualizacao": "2026-12-18T07:50:40",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.7256,
@@ -8,18 +8,18 @@
     "ask": 5.7256
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-17T13:58:01",
+    "ultima_atualizacao": "2026-12-18T07:50:40",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-17",
+        "data": "2026-12-18",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-17",
+        "data": "2026-12-18",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -1220,16 +1220,7 @@
         }
       ],
       "variacao_mes_pct": 9.26,
-      "noticias": [
-        {
-          "titulo": "Feijão/Cepea: Preços do carioca avançam em todas as regiões acompanhadas pelo Cepea",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/feijao-e-graos-especiais/432552-feijao-cepea-precos-do-carioca-avancam-em-todas-as-regioes-acompanhadas-pelo-cepea.html?utm_source=parceiros&utm_medium=rss"
-        }
-      ],
+      "noticias": [],
       "safra_noticias": [],
       "tendencia_curta": "alta",
       "tendencia_media": "alta",
@@ -2383,6 +2374,30 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar sobe nas bolsas após Índia projetar importações de até 3 milhões de toneladas",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433252-acucar-sobe-nas-bolsas-apos-india-projetar-importacoes-de-ate-3-milhoes-de-toneladas.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Índia abre mercado para importações, mas oferta brasileira pressiona preços do açúcar",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433248-india-abre-mercado-para-importacoes-mas-oferta-brasileira-pressiona-precos-do-acucar.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Índia deve importar de 2 mi a 3 mi t de açúcar bruto, diz governo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433269-india-deve-importar-de-2-mi-a-3-mi-t-de-acucar-bruto-diz-governo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Açúcar avança em Nova Iorque e Londres com melhora no cenário externo",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -2421,30 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-14",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433026-acucar-fecha-em-alta-em-apos-india-liberar-importacoes-sem-tarifa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar fecha em alta em Nova York e Londres após recuperação das mínimas do dia",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-11",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432941-acucar-fecha-em-alta-em-nova-york-e-londres-apos-recuperacao-das-minimas-do-dia.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Produção indiana surpreende e açúcar volta a operar próximo das mínimas de duas semanas",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432862-producao-indiana-surpreende-e-acucar-volta-a-operar-proximo-das-minimas-de-duas-semanas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Novas cultivares de cana e espécies florestais terão mais tempo de direito de proteção",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432854-novas-cultivares-de-cana-e-especies-florestais-terao-mais-tempo-de-direito-de-protecao.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3023,6 +3014,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Ritmo de plantio de soja no RS se mantém à frente da média apesar de chuvas, diz Emater",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433274-ritmo-de-plantio-de-soja-no-rs-se-mantem-a-frente-da-media-apesar-de-chuvas-diz-emater.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja dispara mais de 20 pts em Chicago com óleo e petróleo, mas queda do dólar limita ganhos no BR",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433270-soja-dispara-mais-de-20-pts-em-chicago-com-oleo-e-petroleo-mas-queda-do-dolar-limita-ganhos-no-br.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja avança em Chicago nesta 5ª feira com óleo subindo mais de 2% e forte alta do petróleo",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3069,22 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-16",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433163-chegada-de-nova-geracao-de-biotecnologia-na-soja-nao-devera-interromper-expansao-da-tecnologia-anterior-projeta-bayer.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja amplia ganhos em Chicago nesta 4ª feira com petróleo subindo quase 3% e recuperação do óleo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433151-soja-amplia-ganhos-em-chicago-nesta-4-feira-com-petroleo-subindo-quase-3-e-recuperacao-do-oleo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja busca estabilidade em Chicago nesta 4ª, com recuperação do óleo e novas baixas do farelo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433117-soja-busca-estabilidade-em-chicago-nesta-4-com-recuperacao-do-oleo-e-novas-baixas-do-farelo.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3709,45 +3700,20 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-10",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432848-excesso-de-chuva-tira-r-54-milhoes-do-produtor-de-trigo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Brasil começa dezembro pagando 14% a mais pelo trigo importado, apesar de redução no ritmo das compras",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432613-brasil-comeca-dezembro-pagando-14-a-mais-pelo-trigo-importado-apesar-de-reducao-no-ritmo-das-compras.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Argus prevê safra de trigo da Ucrânia no menor nível desde a primeira colheita após o início da guerra",
-          "tema": "Geopolítica",
-          "impacto": "alta",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432596-argus-preve-safra-de-trigo-da-ucrania-no-menor-nivel-desde-a-primeira-colheita-apos-o-inicio-da-guerra.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.12,
-      "score_combinado": 0.0,
+      "score_noticias": 0.0,
+      "score_combinado": -0.05,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 80.739,
       "resistencia": 94.6872,
-      "red_flags": [
-        {
-          "tipo": "evento_externo",
-          "mensagem": "Evento externo detectado: Argus prevê safra de trigo da Ucrânia no menor nível desde a primeira colheita após o início da guerra",
-          "severidade": "media",
-          "impacto_tendencia": "alta",
-          "fonte": "Notícias Agrícolas",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432596-argus-preve-safra-de-trigo-da-ucrania-no-menor-nivel-desde-a-primeira-colheita-apos-o-inicio-da-guerra.html?utm_source=parceiros&utm_medium=rss"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "cafe": {
@@ -4312,6 +4278,38 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café fecha com altas de mais de 2% em NY e de até 2,67% no Brasil, apesar de dólar fraco",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433265-cafe-fecha-com-altas-de-mais-de-2-em-ny-e-de-ate-2-67-no-brasil-apesar-de-dolar-fraco.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Brasil aproxima cafeicultura de mercado em expansão em Bangladesh",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433251-brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Estudo mostra que é possível aumentar plantio de café em MG sem desmatamento",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433261-estudo-mostra-que-e-possivel-aumentar-plantio-de-cafe-em-mg-sem-desmatamento.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Participação em feira de café especial na Coreia pode render US$ 8,3 milhões ao Brasil",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-17",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433245-participacao-em-feira-de-cafe-especial-na-coreia-pode-render-us-8-3-milhoes-ao-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica sustenta altas de mais de 1% em NY, enquanto robusta avança timidamente",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4342,38 +4340,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-16",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433189-usda-eleva-safra-mundial-de-cafe-para-recorde-de-191-6-milhoes-de-sacas-mas-reduz-projecao-de-estoques-finais.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica recupera perdas e fecha perto da estabilidade em NY; robusta sobe mais de 1% em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433185-cafe-arabica-recupera-perdas-e-fecha-perto-da-estabilidade-em-ny-robusta-sobe-mais-de-1-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café: Mundo caminha para 2º ano de superávit, mas estoques mal distribuídos e juros elevados mantêm vulnerabilidade",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433169-cafe-mundo-caminha-para-segundo-ano-de-superavit-mas-estoques-mal-distribuidos-e-juros-elevados-mantem-mercado-vulneravel.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica perde quase 2% em NY nesta 4ª, enquanto robusta busca recuperação em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433153-cafe-arabica-perde-quase-2-em-ny-nesta-4-enquanto-robusta-busca-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica cai mais de 2% em NY nesta 4ª feira, enquanto robusta busca estabilidade em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433123-cafe-arabica-cai-mais-de-2-em-ny-nesta-4-feira-enquanto-robusta-busca-estabilidade-em-londres.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4397,6 +4363,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-18",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-17",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4415,14 +4386,14 @@
           "data": "2026-12-14",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-11",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-18",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-17",
           "valor": 2.7157,
@@ -5053,14 +5024,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-10",
           "url": "https://www.noticiasagricolas.com.br/noticias/leite/432846-conseleite-rs-completa-20-anos-incorporando-avancos-no-setor-do-leite.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Importações brasileiras de lácteos disparam no início de dezembro e compras de leite e derivados mais que dobram",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-07",
-          "url": "https://www.noticiasagricolas.com.br/noticias/leite/432608-importacoes-brasileiras-de-lacteos-disparam-no-inicio-de-dezembro-e-compras-de-leite-e-derivados-mais-que-dobram.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
