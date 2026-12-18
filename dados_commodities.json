@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-18T07:50:40",
+  "ultima_atualizacao": "2026-12-18T13:30:47",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.7256,
-    "variacao_pct": -0.75,
-    "bid": 5.7256,
-    "ask": 5.7256
+    "valor": 5.6807,
+    "variacao_pct": -0.78,
+    "bid": 5.6807,
+    "ask": 5.6807
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-18T07:50:40",
+    "ultima_atualizacao": "2026-12-18T13:30:47",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Conab prepara último leilão de arroz do ano, com R$ 380 milhões e foco no Rio Grande do Sul",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-18",
+          "url": "https://planetaarroz.com.br/conab-prepara-ultimo-leilao-de-arroz-do-ano-com-r-380-milhoes-e-foco-no-rio-grande-do-sul/"
+        },
+        {
           "titulo": "“Será muito difícil o preço do arroz não subir no ano que vem”; entenda a fala do economista da Farsul",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-15",
           "url": "https://planetaarroz.com.br/mercado-do-arroz-tem-mudanca-de-cenario-nas-exportacoes/"
-        },
-        {
-          "titulo": "Produção e beneficiamento de arroz em Japuranã fortalece economia regional",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-15",
-          "url": "https://planetaarroz.com.br/producao-e-beneficiamento-de-arroz-em-japurana-fortalece-economia-regional/"
         }
       ],
       "safra_noticias": [],
@@ -2374,6 +2374,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Line-up aponta exportação de 2,6 mi t de açúcar",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-18",
+          "url": "https://safras.com.br/line-up-aponta-exportacao-de-26-mi-t-de-acucar-2/"
+        },
+        {
           "titulo": "Açúcar sobe nas bolsas após Índia projetar importações de até 3 milhões de toneladas",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -2428,14 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-15",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433051-acucar-cepea-estoques-reduzidos-de-cristal-de-melhor-qualidade-sustentam-precos.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar fecha em alta em após Índia liberar importações sem tarifa",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433026-acucar-fecha-em-alta-em-apos-india-liberar-importacoes-sem-tarifa.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3014,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Grupo Bom Jesus aposta em eficiência agronômica para elevar produtividade da soja",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433305-grupo-bom-jesus-aposta-em-eficiencia-agronomica-para-elevar-produtividade-da-soja.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja amplia ganhos em Chicago nesta 6ª feira, com farelo subindo mais de 1%",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433279-soja-amplia-ganhos-em-chicago-nesta-6-feira-com-farelo-subindo-mais-de-1.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Ritmo de plantio de soja no RS se mantém à frente da média apesar de chuvas, diz Emater",
           "tema": "Clima",
           "impacto": "neutro",
@@ -3060,22 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-16",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433186-soja-perde-forca-em-chicago-com-queda-do-farelo-dolar-forte-e-deterioracao-das-margens-de-esmagamento.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Importador europeu de soja do Brasil deveria remunerar custos da EUDR, diz presidente da Abiove",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433176-importador-europeu-de-soja-do-brasil-deveria-remunerar-custos-da-eudr-diz-presidente-da-abiove.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Chegada de nova geração de biotecnologia na soja não deverá interromper expansão da tecnologia anterior, projeta Bayer",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433163-chegada-de-nova-geracao-de-biotecnologia-na-soja-nao-devera-interromper-expansao-da-tecnologia-anterior-projeta-bayer.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4278,6 +4278,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café: Arábica dispara mais de 2,5% em NY nesta 6ª e robusta amplia recuperação em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433283-cafe-arabica-dispara-mais-de-2-5-em-ny-nesta-6-e-robusta-amplia-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café fecha com altas de mais de 2% em NY e de até 2,67% no Brasil, apesar de dólar fraco",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -4332,14 +4340,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-16",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433196-safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "USDA eleva safra mundial de café para recorde de 191,6 milhões de sacas, mas reduz projeção de estoques finais",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433189-usda-eleva-safra-mundial-de-cafe-para-recorde-de-191-6-milhoes-de-sacas-mas-reduz-projecao-de-estoques-finais.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
