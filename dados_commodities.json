@@ -1,28 +1,15 @@
 {
-  "ultima_atualizacao": "2026-12-21T07:50:31",
+  "ultima_atualizacao": "2026-12-21T16:58:10",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6807,
-    "variacao_pct": -0.78,
-    "bid": 5.6807,
-    "ask": 5.6807
+    "valor": 5.6759,
+    "variacao_pct": -0.08,
+    "bid": 5.6759,
+    "ask": 5.6759
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-21T07:50:31",
-    "noticias": [
-      {
-        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
-        "fonte": "IBGE SIDRA",
-        "data": "2026-12-21",
-        "url": "https://sidra.ibge.gov.br/tabela/5457"
-      },
-      {
-        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
-        "fonte": "IBGE SIDRA",
-        "data": "2026-12-21",
-        "url": "https://sidra.ibge.gov.br/tabela/5457"
-      }
-    ]
+    "ultima_atualizacao": "2026-12-21T16:58:10",
+    "noticias": []
   },
   "commodities": {
     "arroz": {
@@ -2374,20 +2361,20 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Chuva reduz produção de açúcar do Centro-Sul para 37,3 milhões de toneladas e aperta oferta global",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433406-chuva-reduz-producao-de-acucar-do-centro-sul-para-37-3-milhoes-de-toneladas-e-aperta-oferta-global.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Chuva deixa até 45 milhões de toneladas de cana no campo e empurra moagem para a próxima safra",
           "tema": "Clima",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-18",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433326-chuva-deixa-ate-45-milhoes-de-toneladas-de-cana-no-campo-e-empurra-moagem-para-a-proxima-safra.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Line-up aponta exportação de 2,6 mi t de açúcar",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-18",
-          "url": "https://safras.com.br/line-up-aponta-exportacao-de-26-mi-t-de-acucar-2/"
         },
         {
           "titulo": "Açúcar sobe nas bolsas após Índia projetar importações de até 3 milhões de toneladas",
@@ -3014,6 +3001,30 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Exportações de soja do Brasil perdem ritmo em dezembro, mas embarques de farelos avançam",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433411-exportacoes-de-soja-do-brasil-perdem-ritmo-em-dezembro-mas-embarques-de-farelos-avancam.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Casos de ferrugem-asiática saltam 500% e acendem alerta nacional para o manejo da soja na safra 2026/27",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433407-casos-de-ferrugem-asiatica-saltam-500-e-acendem-alerta-nacional-para-o-manejo-da-soja-na-safra-2026-27.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja amplia rali em Chicago nesta 2ª feira, com alta de mais de 25 pontos e julho acima dos US$ 13/bushel",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433391-soja-amplia-rali-em-chicago-nesta-2-feira-com-alta-de-mais-de-25-pontos-e-julho-acima-dos-us-13-bushel.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja/Cepea: Estoques maiores e recuo externo pressionam cotações",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
@@ -3052,30 +3063,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-18",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433330-abiove-faz-cortes-nas-projecoes-de-exportacao-de-soja-do-brasil-e-eleva-esmagamento-em-2027.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja sustenta altas em Chicago nesta 6ª feira, com farelo avançando 1,4% e nova venda anunciada pelo USDA",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433319-soja-sustenta-altas-em-chicago-nesta-6-feira-com-farelo-avancando-1-4-e-nova-venda-anunciada-pelo-usda.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Grupo Bom Jesus aposta em eficiência agronômica para elevar produtividade da soja",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433305-grupo-bom-jesus-aposta-em-eficiencia-agronomica-para-elevar-produtividade-da-soja.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja amplia ganhos em Chicago nesta 6ª feira, com farelo subindo mais de 1%",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433279-soja-amplia-ganhos-em-chicago-nesta-6-feira-com-farelo-subindo-mais-de-1.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3653,6 +3640,14 @@
       ],
       "variacao_mes_pct": 0.01,
       "noticias": [
+        {
+          "titulo": "Brasil acelera importações de trigo em dezembro e retoma embarques do cereal ao exterior",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433404-brasil-acelera-importacoes-de-trigo-em-dezembro-e-retoma-embarques-do-cereal-ao-exterior.html?utm_source=parceiros&utm_medium=rss"
+        },
         {
           "titulo": "Gargalos para importação recorde de trigo pelo Brasil acentuam \"tempestade perfeita\"",
           "tema": "Oferta & Demanda",
@@ -4262,6 +4257,30 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café robusta sobe mais de 1% em Londres com clima no Brasil e possibilidade de recompra de posições",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433414-cafe-robusta-sobe-mais-de-1-em-londres-com-clima-no-brasil-e-possibilidade-de-recompra-de-posicoes.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Fabricante de café Illycaffe está perto de escolher bancos para possível IPO, dizem fontes",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433408-fabricante-de-cafe-illycaffe-esta-perto-de-escolher-bancos-para-possivel-ipo-dizem-fontes.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica recua em NY após altas da última semana; robusta sobe em Londres nesta 2ª",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433368-cafe-arabica-recua-em-ny-apos-fortes-altas-da-ultima-semana-enquanto-robusta-sobe-em-londres-nesta-2-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café atinge máxima de seis semanas em NY com expectativa de menor ritmo das exportações brasileiras",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4300,30 +4319,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-17",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433251-brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Estudo mostra que é possível aumentar plantio de café em MG sem desmatamento",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433261-estudo-mostra-que-e-possivel-aumentar-plantio-de-cafe-em-mg-sem-desmatamento.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Participação em feira de café especial na Coreia pode render US$ 8,3 milhões ao Brasil",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433245-participacao-em-feira-de-cafe-especial-na-coreia-pode-render-us-8-3-milhoes-ao-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica sustenta altas de mais de 1% em NY, enquanto robusta avança timidamente",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433231-cafe-arabica-sustenta-altas-de-mais-de-1-em-ny-enquanto-robusta-avanca-timidamente.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -5005,7 +5000,16 @@
         }
       ],
       "variacao_mes_pct": -3.4,
-      "noticias": [],
+      "noticias": [
+        {
+          "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/leite/433405-importacoes-brasileiras-de-leite-e-queijo-ja-superam-em-dezembro-todo-o-volume-adquirido-no-mesmo-mes-de-2025.html?utm_source=parceiros&utm_medium=rss"
+        }
+      ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "queda",
