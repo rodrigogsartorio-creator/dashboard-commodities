@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-18T13:30:47",
+  "ultima_atualizacao": "2026-12-21T07:50:31",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6807,
@@ -8,18 +8,18 @@
     "ask": 5.6807
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-18T13:30:47",
+    "ultima_atualizacao": "2026-12-21T07:50:31",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-18",
+        "data": "2026-12-21",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-18",
+        "data": "2026-12-21",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Fundamentos externos seguem altistas para arroz, mas curto prazo é incerto",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-18",
+          "url": "https://planetaarroz.com.br/fundamentos-externos-seguem-altistas-para-arroz-mas-curto-prazo-e-incerto/"
+        },
+        {
           "titulo": "Conab prepara último leilão de arroz do ano, com R$ 380 milhões e foco no Rio Grande do Sul",
           "tema": "Safra",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "SNA",
           "data": "2026-12-16",
           "url": "https://sna.agr.br/arroz-media-semanal-dos-precos-e-a-menor-desde-setembro/"
-        },
-        {
-          "titulo": "Mercado do arroz tem mudança de cenário nas exportações",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-15",
-          "url": "https://planetaarroz.com.br/mercado-do-arroz-tem-mudanca-de-cenario-nas-exportacoes/"
         }
       ],
       "safra_noticias": [],
@@ -2374,6 +2374,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Chuva deixa até 45 milhões de toneladas de cana no campo e empurra moagem para a próxima safra",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433326-chuva-deixa-ate-45-milhoes-de-toneladas-de-cana-no-campo-e-empurra-moagem-para-a-proxima-safra.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Line-up aponta exportação de 2,6 mi t de açúcar",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
@@ -2428,14 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-15",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433094-sem-limite-e-sem-tarifa-india-libera-importacao-de-acucar-bruto-ate-julho-de-2027.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar/Cepea: Estoques reduzidos de cristal de melhor qualidade sustentam preços",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433051-acucar-cepea-estoques-reduzidos-de-cristal-de-melhor-qualidade-sustentam-precos.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3014,54 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja/Cepea: Estoques maiores e recuo externo pressionam cotações",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433358-soja-cepea-estoques-maiores-e-recuo-externo-pressionam-cotacoes.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja dispara mais de 20 pts em Chicago nesta 2ª feira, com clima no Brasil e forte alta do farelo no radar",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433357-soja-dispara-mais-de-20-pts-em-chicago-nesta-2-feira-com-clima-no-brasil-e-forte-alta-do-farelo-no-radar.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja sobe mais de 10 pts em Chicago nesta 6ª, com farelo liderando ganhos e nova venda dos EUA",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433337-soja-sobe-mais-de-10-pts-em-chicago-nesta-6-com-farelo-liderando-ganhos-e-nova-venda-dos-eua.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Avanço da soja no Brasil reduzirá ritmo em 10 anos, mas área ainda crescerá 24%, projeta governo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433341-avanco-da-soja-no-brasil-reduzira-ritmo-em-10-anos-mas-area-ainda-crescera-24-projeta-governo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Abiove faz cortes nas projeções de exportação de soja do Brasil e eleva esmagamento em 2027",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433330-abiove-faz-cortes-nas-projecoes-de-exportacao-de-soja-do-brasil-e-eleva-esmagamento-em-2027.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja sustenta altas em Chicago nesta 6ª feira, com farelo avançando 1,4% e nova venda anunciada pelo USDA",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433319-soja-sustenta-altas-em-chicago-nesta-6-feira-com-farelo-avancando-1-4-e-nova-venda-anunciada-pelo-usda.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Grupo Bom Jesus aposta em eficiência agronômica para elevar produtividade da soja",
           "tema": "Safra",
           "impacto": "neutro",
@@ -3028,54 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-18",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433279-soja-amplia-ganhos-em-chicago-nesta-6-feira-com-farelo-subindo-mais-de-1.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Ritmo de plantio de soja no RS se mantém à frente da média apesar de chuvas, diz Emater",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433274-ritmo-de-plantio-de-soja-no-rs-se-mantem-a-frente-da-media-apesar-de-chuvas-diz-emater.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja dispara mais de 20 pts em Chicago com óleo e petróleo, mas queda do dólar limita ganhos no BR",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433270-soja-dispara-mais-de-20-pts-em-chicago-com-oleo-e-petroleo-mas-queda-do-dolar-limita-ganhos-no-br.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja avança em Chicago nesta 5ª feira com óleo subindo mais de 2% e forte alta do petróleo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433228-soja-avanca-em-chicago-nesta-5-feira-com-oleo-subindo-mais-de-2-e-forte-alta-do-petroleo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja sobe em Chicago nesta 5ª feira, com óleo avançando quase 2% e novas altas do petróleo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433201-soja-sobe-em-chicago-nesta-5-feira-com-oleo-avancando-quase-2-e-novas-altas-do-petroleo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Enquanto a genética da soja evolui, novos desafios surgem nas lavouras e exigem avanços nas pesquisas",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433174-enquanto-a-genetica-da-soja-evolui-novos-desafios-surgem-nas-lavouras-e-exigem-avancos-nas-pesquisas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja perde força em Chicago com queda do farelo, dólar forte e deterioração das margens de esmagamento",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433186-soja-perde-forca-em-chicago-com-queda-do-farelo-dolar-forte-e-deterioracao-das-margens-de-esmagamento.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3684,22 +3684,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-11",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432922-plantio-de-trigo-na-india-esta-atrasado-enquanto-area-de-canola-atinge-nivel-recorde.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "USDA corta safra de trigo do Brasil em quase 14%, eleva importações e amplia produção argentina",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432850-usda-corta-safra-de-trigo-do-brasil-em-quase-14-eleva-importacoes-e-amplia-producao-argentina.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Excesso de chuva tira R$ 54 milhões do produtor de trigo",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432848-excesso-de-chuva-tira-r-54-milhoes-do-produtor-de-trigo.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4278,6 +4262,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café atinge máxima de seis semanas em NY com expectativa de menor ritmo das exportações brasileiras",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433334-cafe-atinge-maxima-de-seis-semanas-em-ny-com-expectativa-de-menor-ritmo-das-exportacoes-brasileiras.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café dispara mais de 3% em Nova York e robusta amplia ganhos para cerca de 2% em Londres nesta 6ª feira",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-18",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433320-cafe-dispara-mais-de-3-em-nova-york-e-robusta-amplia-ganhos-para-cerca-de-2-em-londres-nesta-6-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café: Arábica dispara mais de 2,5% em NY nesta 6ª e robusta amplia recuperação em Londres",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4324,22 +4324,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-17",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433231-cafe-arabica-sustenta-altas-de-mais-de-1-em-ny-enquanto-robusta-avanca-timidamente.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica sobe mais de 1% em NY nesta 5ª feira, e robusta também busca recuperação em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433205-cafe-arabica-sobe-mais-de-1-em-ny-nesta-5-feira-e-robusta-tambem-busca-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Safra de café do Brasil cairá em 27/28 com recuo acentuado no arábica, prevê Sucafina",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433196-safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4363,6 +4347,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-21",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-18",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4381,14 +4370,14 @@
           "data": "2026-12-15",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-14",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-21",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-18",
           "valor": 2.7157,
@@ -5016,16 +5005,7 @@
         }
       ],
       "variacao_mes_pct": -3.4,
-      "noticias": [
-        {
-          "titulo": "Conseleite/RS completa 20 anos incorporando avanços no setor do leite",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-10",
-          "url": "https://www.noticiasagricolas.com.br/noticias/leite/432846-conseleite-rs-completa-20-anos-incorporando-avancos-no-setor-do-leite.html?utm_source=parceiros&utm_medium=rss"
-        }
-      ],
+      "noticias": [],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "queda",
