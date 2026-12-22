@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-21T16:58:10",
+  "ultima_atualizacao": "2026-12-22T07:50:25",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6759,
@@ -8,8 +8,21 @@
     "ask": 5.6759
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-21T16:58:10",
-    "noticias": []
+    "ultima_atualizacao": "2026-12-22T07:50:25",
+    "noticias": [
+      {
+        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-22",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      },
+      {
+        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-22",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      }
+    ]
   },
   "commodities": {
     "arroz": {
@@ -574,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Arroz/Cepea: Negociações desaceleram; Conab reduz estimativa de produção e estoques",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433435-arroz-cepea-negociacoes-desaceleram-conab-reduz-estimativa-de-producao-e-estoques.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Fundamentos externos seguem altistas para arroz, mas curto prazo é incerto",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -628,14 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-16",
           "url": "https://planetaarroz.com.br/federarroz-preve-mercado-de-arroz-mais-equilibrado-em-2027-mas-alerta-para-dividas-e-desafios/"
-        },
-        {
-          "titulo": "Arroz: Média semanal dos preços é a menor desde setembro",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "SNA",
-          "data": "2026-12-16",
-          "url": "https://sna.agr.br/arroz-media-semanal-dos-precos-e-a-menor-desde-setembro/"
         }
       ],
       "safra_noticias": [],
@@ -2361,12 +2374,36 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Retro 2026 - Açúcar/Cepea: Após queda no 1º semestre, preço se recupera e atinge maior patamar desde maio/25",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433432-retro-2026-acucar-cepea-apos-queda-no-1-semestre-preco-se-recupera-e-atinge-maior-patamar-desde-maio-25.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Açúcar recua em Nova Iorque com avanço da produção brasileira",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433418-acucar-recua-em-nova-iorque-com-avanco-da-producao-brasileira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Chuva reduz produção de açúcar do Centro-Sul para 37,3 milhões de toneladas e aperta oferta global",
           "tema": "Clima",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433406-chuva-reduz-producao-de-acucar-do-centro-sul-para-37-3-milhoes-de-toneladas-e-aperta-oferta-global.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Exportação de açúcar atinge 1,8 mi t em dezembro – Secex",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-21",
+          "url": "https://safras.com.br/exportacao-de-acucar-atinge-18-mi-t-em-dezembro-secex/"
         },
         {
           "titulo": "Chuva deixa até 45 milhões de toneladas de cana no campo e empurra moagem para a próxima safra",
@@ -2399,30 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-17",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433269-india-deve-importar-de-2-mi-a-3-mi-t-de-acucar-bruto-diz-governo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar avança em Nova Iorque e Londres com melhora no cenário externo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433177-acucar-avanca-em-nova-iorque-e-londres-com-melhora-no-cenario-externo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar recua mais de 2% em Nova Iorque com avanço da produção brasileira no radar",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433097-acucar-recua-mais-de-2-em-nova-iorque-com-avanco-da-producao-brasileira-no-radar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Sem limite e sem tarifa: Índia libera importação de açúcar bruto até julho de 2027",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433094-sem-limite-e-sem-tarifa-india-libera-importacao-de-acucar-bruto-ate-julho-de-2027.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3001,6 +3014,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja tem leve realização de lucros em Chicago nesta 3ª feira após forte rali; petróleo segue em alta",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433430-soja-tem-leve-realizacao-de-lucros-em-chicago-nesta-3-feira-apos-forte-rali-petroleo-segue-em-alta.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja mantém forte rali em Chicago, chega aos US$ 13 por bushel e amplia prêmio de risco climático sobre a safra brasileira",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-21",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433422-soja-mantem-forte-rali-em-chicago-chega-aos-us-13-por-bushel-e-amplia-premio-de-risco-climatico-sobre-a-safra-brasileira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Exportações de soja do Brasil perdem ritmo em dezembro, mas embarques de farelos avançam",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3047,22 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-18",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433337-soja-sobe-mais-de-10-pts-em-chicago-nesta-6-com-farelo-liderando-ganhos-e-nova-venda-dos-eua.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Avanço da soja no Brasil reduzirá ritmo em 10 anos, mas área ainda crescerá 24%, projeta governo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433341-avanco-da-soja-no-brasil-reduzira-ritmo-em-10-anos-mas-area-ainda-crescera-24-projeta-governo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Abiove faz cortes nas projeções de exportação de soja do Brasil e eleva esmagamento em 2027",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433330-abiove-faz-cortes-nas-projecoes-de-exportacao-de-soja-do-brasil-e-eleva-esmagamento-em-2027.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3641,6 +3654,14 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "Trigo/Cepea: Queda na produção nacional amplia necessidade de importações",
+          "tema": "Safra",
+          "impacto": "alta",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433434-trigo-cepea-queda-na-producao-nacional-amplia-necessidade-de-importacoes.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Brasil acelera importações de trigo em dezembro e retoma embarques do cereal ao exterior",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3671,22 +3692,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-14",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433011-br-importa-237-mil-t-de-trigo-em-dezembro-preco-medio-11-superior-ao-de-2025.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Plantio de trigo na Índia está atrasado, enquanto área de canola atinge nível recorde",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-11",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432922-plantio-de-trigo-na-india-esta-atrasado-enquanto-area-de-canola-atinge-nivel-recorde.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.0,
-      "score_combinado": -0.05,
+      "score_noticias": 0.2,
+      "score_combinado": 0.03,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
@@ -4342,6 +4355,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-22",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-21",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4360,14 +4378,14 @@
           "data": "2026-12-16",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-15",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-22",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-21",
           "valor": 2.7157,
