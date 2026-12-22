@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-22T07:50:25",
+  "ultima_atualizacao": "2026-12-22T14:43:28",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6759,
-    "variacao_pct": -0.08,
-    "bid": 5.6759,
-    "ask": 5.6759
+    "valor": 5.6635,
+    "variacao_pct": -0.22,
+    "bid": 5.6635,
+    "ask": 5.6635
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-22T07:50:25",
+    "ultima_atualizacao": "2026-12-22T14:43:28",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -2382,6 +2382,14 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433432-retro-2026-acucar-cepea-apos-queda-no-1-semestre-preco-se-recupera-e-atinge-maior-patamar-desde-maio-25.html?utm_source=parceiros&utm_medium=rss"
         },
         {
+          "titulo": "Conab aponta safra de cana do Brasil em 2026/27 de 694,2 milhões de toneladas",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-22",
+          "url": "https://safras.com.br/conab-aponta-safra-de-cana-do-brasil-em-2026-27-de-6942-milhoes-de-toneladas/"
+        },
+        {
           "titulo": "Açúcar recua em Nova Iorque com avanço da produção brasileira",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2428,14 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-17",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433248-india-abre-mercado-para-importacoes-mas-oferta-brasileira-pressiona-precos-do-acucar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Índia deve importar de 2 mi a 3 mi t de açúcar bruto, diz governo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433269-india-deve-importar-de-2-mi-a-3-mi-t-de-acucar-bruto-diz-governo.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3014,30 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja recua forte em Chicago após rally acompanha tombo de quase 2% do farelo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433477-soja-recua-forte-em-chicago-apos-rally-acompanha-tombo-de-quase-2-do-farelo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "USDA informa nova venda de mais de 200 mil t de soja para China",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433469-usda-informa-nova-venda-de-mais-de-200-mil-t-de-soja-para-china.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Dólar impulsiona preço da soja no Brasil em 2026",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433465-dolar-impulsiona-preco-da-soja-no-brasil-em-2026.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja tem leve realização de lucros em Chicago nesta 3ª feira após forte rali; petróleo segue em alta",
           "tema": "Câmbio",
           "impacto": "neutro",
@@ -3052,30 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433391-soja-amplia-rali-em-chicago-nesta-2-feira-com-alta-de-mais-de-25-pontos-e-julho-acima-dos-us-13-bushel.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja/Cepea: Estoques maiores e recuo externo pressionam cotações",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433358-soja-cepea-estoques-maiores-e-recuo-externo-pressionam-cotacoes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja dispara mais de 20 pts em Chicago nesta 2ª feira, com clima no Brasil e forte alta do farelo no radar",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433357-soja-dispara-mais-de-20-pts-em-chicago-nesta-2-feira-com-clima-no-brasil-e-forte-alta-do-farelo-no-radar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja sobe mais de 10 pts em Chicago nesta 6ª, com farelo liderando ganhos e nova venda dos EUA",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433337-soja-sobe-mais-de-10-pts-em-chicago-nesta-6-com-farelo-liderando-ganhos-e-nova-venda-dos-eua.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4270,6 +4270,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café robusta sobe mais de 1% em Londres, enquanto arábica recua em NY nesta 3ª feira",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433479-cafe-robusta-sobe-mais-de-1-em-londres-enquanto-arabica-recua-em-ny-nesta-3-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica retoma altas em NY nesta 3ª, enquanto robusta opera perto da estabilidade em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433438-cafe-arabica-retoma-altas-em-ny-nesta-3-enquanto-robusta-opera-perto-da-estabilidade-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café robusta sobe mais de 1% em Londres com clima no Brasil e possibilidade de recompra de posições",
           "tema": "Clima",
           "impacto": "neutro",
@@ -4316,22 +4332,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-18",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433283-cafe-arabica-dispara-mais-de-2-5-em-ny-nesta-6-e-robusta-amplia-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café fecha com altas de mais de 2% em NY e de até 2,67% no Brasil, apesar de dólar fraco",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433265-cafe-fecha-com-altas-de-mais-de-2-em-ny-e-de-ate-2-67-no-brasil-apesar-de-dolar-fraco.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Brasil aproxima cafeicultura de mercado em expansão em Bangladesh",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433251-brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
