@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-22T14:43:28",
+  "ultima_atualizacao": "2026-12-23T07:50:25",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6635,
@@ -8,18 +8,18 @@
     "ask": 5.6635
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-22T14:43:28",
+    "ultima_atualizacao": "2026-12-23T07:50:25",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-22",
+        "data": "2026-12-23",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-22",
+        "data": "2026-12-23",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -595,6 +595,14 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/graos/433435-arroz-cepea-negociacoes-desaceleram-conab-reduz-estimativa-de-producao-e-estoques.html?utm_source=parceiros&utm_medium=rss"
         },
         {
+          "titulo": "A supertempestade no Sul que pode fazer disparar o preço do arroz",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-22",
+          "url": "https://planetaarroz.com.br/a-supertempestade-no-sul-que-pode-fazer-disparar-o-preco-do-arroz/"
+        },
+        {
           "titulo": "Fundamentos externos seguem altistas para arroz, mas curto prazo é incerto",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-16",
           "url": "https://planetaarroz.com.br/estoques-de-arroz-e-trigo-da-india-atingem-maximas-com-aumento-das-compras-do-governo/"
-        },
-        {
-          "titulo": "Federarroz prevê mercado de arroz mais equilibrado em 2027, mas alerta para dívidas e desafios",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-16",
-          "url": "https://planetaarroz.com.br/federarroz-preve-mercado-de-arroz-mais-equilibrado-em-2027-mas-alerta-para-dividas-e-desafios/"
         }
       ],
       "safra_noticias": [],
@@ -2374,6 +2374,30 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar perde força em Nova Iorque e Londres após dados de produção do Brasil",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433492-acucar-perde-forca-em-nova-iorque-e-londres-apos-dados-de-producao-do-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Etanol de milho vira protagonista da safra e açúcar perde espaço, mostra Conab",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433489-etanol-de-milho-vira-protagonista-da-safra-e-acucar-perde-espaco-mostra-conab.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Conab reduz projeção para produção de cana 26/27 e eleva para etanol de milho",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433459-conab-reduz-projecao-para-producao-de-cana-2627-e-eleva-para-etanol-de-milho.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Retro 2026 - Açúcar/Cepea: Após queda no 1º semestre, preço se recupera e atinge maior patamar desde maio/25",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -2412,30 +2436,6 @@
           "fonte": "SAFRAS",
           "data": "2026-12-21",
           "url": "https://safras.com.br/exportacao-de-acucar-atinge-18-mi-t-em-dezembro-secex/"
-        },
-        {
-          "titulo": "Chuva deixa até 45 milhões de toneladas de cana no campo e empurra moagem para a próxima safra",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433326-chuva-deixa-ate-45-milhoes-de-toneladas-de-cana-no-campo-e-empurra-moagem-para-a-proxima-safra.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar sobe nas bolsas após Índia projetar importações de até 3 milhões de toneladas",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433252-acucar-sobe-nas-bolsas-apos-india-projetar-importacoes-de-ate-3-milhoes-de-toneladas.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Índia abre mercado para importações, mas oferta brasileira pressiona preços do açúcar",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-17",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433248-india-abre-mercado-para-importacoes-mas-oferta-brasileira-pressiona-precos-do-acucar.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3014,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja ensaia recuperação técnica em Chicago nesta 4ª feira, mas forte volatilidade mantém mercado em alerta",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433502-soja-ensaia-recuperacao-tecnica-em-chicago-nesta-4-feira-mas-forte-volatilidade-mantem-mercado-em-alerta.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja despenca mais de 25 pts em Chicago com novas tensões entre China e EUA, mas clima no Brasil ainda preocupa",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433495-soja-despenca-mais-de-25-pts-em-chicago-com-novas-tensoes-entre-china-e-eua-mas-clima-no-brasil-ainda-preocupa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja recua forte em Chicago após rally acompanha tombo de quase 2% do farelo",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3060,22 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433411-exportacoes-de-soja-do-brasil-perdem-ritmo-em-dezembro-mas-embarques-de-farelos-avancam.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Casos de ferrugem-asiática saltam 500% e acendem alerta nacional para o manejo da soja na safra 2026/27",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433407-casos-de-ferrugem-asiatica-saltam-500-e-acendem-alerta-nacional-para-o-manejo-da-soja-na-safra-2026-27.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja amplia rali em Chicago nesta 2ª feira, com alta de mais de 25 pontos e julho acima dos US$ 13/bushel",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433391-soja-amplia-rali-em-chicago-nesta-2-feira-com-alta-de-mais-de-25-pontos-e-julho-acima-dos-us-13-bushel.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4270,6 +4270,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica recupera parte das perdas em NY nesta 4ª feira e volatilidade segue intensa",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433503-cafe-arabica-recupera-parte-das-perdas-em-ny-nesta-4-feira-e-volatilidade-segue-intensa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café arábica recua mais de 2% em NY com avanço dos estoques, enquanto robusta sobe em Londres",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-22",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433497-cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café robusta sobe mais de 1% em Londres, enquanto arábica recua em NY nesta 3ª feira",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4316,22 +4332,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-18",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433334-cafe-atinge-maxima-de-seis-semanas-em-ny-com-expectativa-de-menor-ritmo-das-exportacoes-brasileiras.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café dispara mais de 3% em Nova York e robusta amplia ganhos para cerca de 2% em Londres nesta 6ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433320-cafe-dispara-mais-de-3-em-nova-york-e-robusta-amplia-ganhos-para-cerca-de-2-em-londres-nesta-6-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café: Arábica dispara mais de 2,5% em NY nesta 6ª e robusta amplia recuperação em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433283-cafe-arabica-dispara-mais-de-2-5-em-ny-nesta-6-e-robusta-amplia-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4355,6 +4355,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-23",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-22",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4373,14 +4378,14 @@
           "data": "2026-12-17",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-16",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-23",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-22",
           "valor": 2.7157,
