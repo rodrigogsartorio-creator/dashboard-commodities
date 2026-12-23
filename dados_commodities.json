@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-23T07:50:25",
+  "ultima_atualizacao": "2026-12-23T14:37:55",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6635,
-    "variacao_pct": -0.22,
-    "bid": 5.6635,
-    "ask": 5.6635
+    "valor": 5.6568,
+    "variacao_pct": -0.12,
+    "bid": 5.6568,
+    "ask": 5.6568
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-23T07:50:25",
+    "ultima_atualizacao": "2026-12-23T14:37:55",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -587,6 +587,54 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Arrozes especiais crescem 3,8% em volume na contramão da categoria",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433510-arrozes-especiais-crescem-3-8-em-volume-na-contramao-da-categoria.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Mundo vê risco na oferta de arroz e preço interno não reage",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-23",
+          "url": "https://planetaarroz.com.br/mundo-ve-risco-na-oferta-de-arroz-e-preco-interno-nao-reage/"
+        },
+        {
+          "titulo": "Oferta global de arroz acende alerta para 2027, mas cotações internas no Brasil seguem estagnadas",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-23",
+          "url": "https://planetaarroz.com.br/oferta-global-de-arroz-acende-alerta-para-2027-mas-cotacoes-internas-no-brasil-seguem-estagnadas/"
+        },
+        {
+          "titulo": "Indonésia pode precisar importar arroz em 2027 por impacto da seca na produção",
+          "tema": "Clima",
+          "impacto": "alta",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-23",
+          "url": "https://planetaarroz.com.br/indonesia-pode-precisar-importar-arroz-em-2027-por-impacto-da-seca-na-producao/"
+        },
+        {
+          "titulo": "Bitcoin perde até para o arroz em 2026: quem investiu no grão teria quase 4 vezes mais dinheiro",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-23",
+          "url": "https://planetaarroz.com.br/bitcoin-perde-ate-para-o-arroz-em-2026-quem-investiu-no-grao-teria-quase-4-vezes-mais-dinheiro/"
+        },
+        {
+          "titulo": "Etanol de arroz pode abrir novo mercado para a produção da Zona Sul do RS",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-23",
+          "url": "https://planetaarroz.com.br/etanol-de-arroz-pode-abrir-novo-mercado-para-a-producao-da-zona-sul/"
+        },
+        {
           "titulo": "Arroz/Cepea: Negociações desaceleram; Conab reduz estimativa de produção e estoques",
           "tema": "Safra",
           "impacto": "neutro",
@@ -601,68 +649,29 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-22",
           "url": "https://planetaarroz.com.br/a-supertempestade-no-sul-que-pode-fazer-disparar-o-preco-do-arroz/"
-        },
-        {
-          "titulo": "Fundamentos externos seguem altistas para arroz, mas curto prazo é incerto",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-18",
-          "url": "https://planetaarroz.com.br/fundamentos-externos-seguem-altistas-para-arroz-mas-curto-prazo-e-incerto/"
-        },
-        {
-          "titulo": "Conab prepara último leilão de arroz do ano, com R$ 380 milhões e foco no Rio Grande do Sul",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-18",
-          "url": "https://planetaarroz.com.br/conab-prepara-ultimo-leilao-de-arroz-do-ano-com-r-380-milhoes-e-foco-no-rio-grande-do-sul/"
-        },
-        {
-          "titulo": "“Será muito difícil o preço do arroz não subir no ano que vem”; entenda a fala do economista da Farsul",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-17",
-          "url": "https://planetaarroz.com.br/sera-muito-dificil-o-preco-do-arroz-nao-subir-no-ano-que-vem-entenda-a-fala-do-economista-da-farsul/"
-        },
-        {
-          "titulo": "Arroz/Cepea: Média semanal dos preços é a menor desde setembro",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433121-arroz-cepea-media-semanal-dos-precos-e-a-menor-desde-setembro.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Arroz brasileiro é mais de 20% barato que o dos EUA",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-16",
-          "url": "https://planetaarroz.com.br/arroz-brasileiro-e-mais-de-20-barato-que-o-dos-eua/"
-        },
-        {
-          "titulo": "Estoques de arroz e trigo da Índia atingem máximas com aumento das compras do governo",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-16",
-          "url": "https://planetaarroz.com.br/estoques-de-arroz-e-trigo-da-india-atingem-maximas-com-aumento-das-compras-do-governo/"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.49,
-      "score_noticias": 0.0,
-      "score_combinado": -0.29,
+      "score_noticias": 0.12,
+      "score_combinado": -0.24,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.5% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 83.22) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 58.98,
       "resistencia": 83.22,
-      "red_flags": [],
+      "red_flags": [
+        {
+          "tipo": "evento_externo",
+          "mensagem": "Evento externo detectado: Indonésia pode precisar importar arroz em 2027 por impacto da seca na produção",
+          "severidade": "media",
+          "impacto_tendencia": "alta",
+          "fonte": "Planeta Arroz",
+          "url": "https://planetaarroz.com.br/indonesia-pode-precisar-importar-arroz-em-2027-por-impacto-da-seca-na-producao/"
+        }
+      ],
       "insight_gerado_por": "regras"
     },
     "feijao_carioca": {
@@ -2374,6 +2383,22 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Moagem da safra de cana 2026-2027 no Norte-Nordeste ultrapassa 45% do previsto, mantendo mix alcooleiro",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433509-moagem-da-safra-de-cana-2026-2027-no-norte-nordeste-ultrapassa-45-do-previsto-mantendo-mix-alcooleiro.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Preços do açúcar dispararam em 2026 diante de queda da produção da Índia, mas real fraco conteve ganhos",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-23",
+          "url": "https://safras.com.br/precos-do-acucar-dispararam-em-2026-diante-de-queda-da-producao-da-india-mas-real-fraco-conteve-ganhos/"
+        },
+        {
           "titulo": "Açúcar perde força em Nova Iorque e Londres após dados de produção do Brasil",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2406,14 +2431,6 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433432-retro-2026-acucar-cepea-apos-queda-no-1-semestre-preco-se-recupera-e-atinge-maior-patamar-desde-maio-25.html?utm_source=parceiros&utm_medium=rss"
         },
         {
-          "titulo": "Conab aponta safra de cana do Brasil em 2026/27 de 694,2 milhões de toneladas",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-22",
-          "url": "https://safras.com.br/conab-aponta-safra-de-cana-do-brasil-em-2026-27-de-6942-milhoes-de-toneladas/"
-        },
-        {
           "titulo": "Açúcar recua em Nova Iorque com avanço da produção brasileira",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2428,14 +2445,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433406-chuva-reduz-producao-de-acucar-do-centro-sul-para-37-3-milhoes-de-toneladas-e-aperta-oferta-global.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Exportação de açúcar atinge 1,8 mi t em dezembro – Secex",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-21",
-          "url": "https://safras.com.br/exportacao-de-acucar-atinge-18-mi-t-em-dezembro-secex/"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3023,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja mantém leves altas em Chicago nesta 4ª, mas óleo cai mais de 1% acompanhando petróleo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433535-soja-mantem-leves-altas-em-chicago-nesta-4-mas-oleo-cai-mais-de-1-acompanhando-petroleo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja ensaia recuperação técnica em Chicago nesta 4ª feira, mas forte volatilidade mantém mercado em alerta",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3068,14 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433422-soja-mantem-forte-rali-em-chicago-chega-aos-us-13-por-bushel-e-amplia-premio-de-risco-climatico-sobre-a-safra-brasileira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Exportações de soja do Brasil perdem ritmo em dezembro, mas embarques de farelos avançam",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433411-exportacoes-de-soja-do-brasil-perdem-ritmo-em-dezembro-mas-embarques-de-farelos-avancam.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4270,6 +4279,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica dispara mais de 4% em NY e rompe os 290 cents/lb nesta 4ª feira",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433538-cafe-arabica-dispara-mais-de-4-em-ny-e-rompe-os-290-cents-lb-nesta-4-feira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Retro 2026 - Café/Cepea: Safra recorde pressiona cotações; estoques baixos e clima mantêm volatilidade",
+          "tema": "Clima",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433512-retro-2026-cafe-cepea-safra-recorde-pressiona-cotacoes-estoques-baixos-e-clima-mantem-volatilidade.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica recupera parte das perdas em NY nesta 4ª feira e volatilidade segue intensa",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4316,30 +4341,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433408-fabricante-de-cafe-illycaffe-esta-perto-de-escolher-bancos-para-possivel-ipo-dizem-fontes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica recua em NY após altas da última semana; robusta sobe em Londres nesta 2ª",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433368-cafe-arabica-recua-em-ny-apos-fortes-altas-da-ultima-semana-enquanto-robusta-sobe-em-londres-nesta-2-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café atinge máxima de seis semanas em NY com expectativa de menor ritmo das exportações brasileiras",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-18",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433334-cafe-atinge-maxima-de-seis-semanas-em-ny-com-expectativa-de-menor-ritmo-das-exportacoes-brasileiras.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": -0.37,
-      "score_noticias": 0.0,
-      "score_combinado": -0.22,
+      "score_noticias": -0.12,
+      "score_combinado": -0.27,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
