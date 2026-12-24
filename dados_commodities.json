@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-23T14:37:55",
+  "ultima_atualizacao": "2026-12-24T07:50:27",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6568,
@@ -8,18 +8,18 @@
     "ask": 5.6568
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-23T14:37:55",
+    "ultima_atualizacao": "2026-12-24T07:50:27",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-23",
+        "data": "2026-12-24",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-23",
+        "data": "2026-12-24",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -595,6 +595,14 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/graos/433510-arrozes-especiais-crescem-3-8-em-volume-na-contramao-da-categoria.html?utm_source=parceiros&utm_medium=rss"
         },
         {
+          "titulo": "Ano de 2026 foi de excesso de oferta disfarçado por recuperação de preço do arroz",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-23",
+          "url": "https://planetaarroz.com.br/ano-de-2026-foi-de-excesso-de-oferta-disfarcado-por-recuperacao-de-preco-do-arroz/"
+        },
+        {
           "titulo": "Mundo vê risco na oferta de arroz e preço interno não reage",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/graos/433435-arroz-cepea-negociacoes-desaceleram-conab-reduz-estimativa-de-producao-e-estoques.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "A supertempestade no Sul que pode fazer disparar o preço do arroz",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-22",
-          "url": "https://planetaarroz.com.br/a-supertempestade-no-sul-que-pode-fazer-disparar-o-preco-do-arroz/"
         }
       ],
       "safra_noticias": [],
@@ -2383,6 +2383,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar dispara em Nova Iorque e Londres com real valorizado e corte na produção da Conab",
+          "tema": "Safra",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433548-acucar-dispara-em-nova-iorque-e-londres-com-real-valorizado-e-corte-na-producao-da-conab.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Moagem da safra de cana 2026-2027 no Norte-Nordeste ultrapassa 45% do previsto, mantendo mix alcooleiro",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2437,22 +2445,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433418-acucar-recua-em-nova-iorque-com-avanco-da-producao-brasileira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Chuva reduz produção de açúcar do Centro-Sul para 37,3 milhões de toneladas e aperta oferta global",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433406-chuva-reduz-producao-de-acucar-do-centro-sul-para-37-3-milhoes-de-toneladas-e-aperta-oferta-global.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.4,
-      "score_noticias": 0.0,
-      "score_combinado": 0.24,
+      "score_noticias": -0.12,
+      "score_combinado": 0.19,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+1.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 131.21) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -3023,6 +3023,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433557-soja-sobe-mais-de-17-pontos-em-chicago-recupera-parte-das-fortes-perdas-e-mantem-clima-no-brasil-no-radar.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja mantém leves altas em Chicago nesta 4ª, mas óleo cai mais de 1% acompanhando petróleo",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3077,14 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433430-soja-tem-leve-realizacao-de-lucros-em-chicago-nesta-3-feira-apos-forte-rali-petroleo-segue-em-alta.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja mantém forte rali em Chicago, chega aos US$ 13 por bushel e amplia prêmio de risco climático sobre a safra brasileira",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433422-soja-mantem-forte-rali-em-chicago-chega-aos-us-13-por-bushel-e-amplia-premio-de-risco-climatico-sobre-a-safra-brasileira.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4279,6 +4279,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica dispara 5,4% em NY, atinge máxima de sete semanas e volta a flertar com os 300 cents/lb",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-23",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433552-cafe-arabica-dispara-5-4-em-ny-atinge-maxima-de-sete-semanas-e-volta-a-flertar-com-os-300-cents-lb.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica dispara mais de 4% em NY e rompe os 290 cents/lb nesta 4ª feira",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4333,14 +4341,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433414-cafe-robusta-sobe-mais-de-1-em-londres-com-clima-no-brasil-e-possibilidade-de-recompra-de-posicoes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Fabricante de café Illycaffe está perto de escolher bancos para possível IPO, dizem fontes",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433408-fabricante-de-cafe-illycaffe-esta-perto-de-escolher-bancos-para-possivel-ipo-dizem-fontes.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4364,6 +4364,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-24",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-23",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4382,14 +4387,14 @@
           "data": "2026-12-18",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-17",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-24",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-23",
           "valor": 2.7157,
@@ -5031,7 +5036,7 @@
           "variacao_pct": null
         }
       ],
-      "variacao_mes_pct": -3.4,
+      "variacao_mes_pct": 0.0,
       "noticias": [
         {
           "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
@@ -5044,12 +5049,12 @@
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
-      "tendencia_media": "queda",
+      "tendencia_media": "estavel",
       "score_preco": 0.0,
       "score_noticias": 0.0,
       "score_combinado": 0.0,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.0% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 2.49) e resistência (R$ 2.81).</li></ul>",
-      "insight_medio_prazo": "<ul class='insight-list'><li>Tendência de queda no médio prazo (90-360 dias).</li><li>Negocie contratos e evite fixar preços altos por longos períodos.</li></ul>",
+      "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 2.4884,
       "resistencia": 2.8113,
