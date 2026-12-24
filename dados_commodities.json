@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-24T07:50:27",
+  "ultima_atualizacao": "2026-12-24T14:28:02",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6568,
-    "variacao_pct": -0.12,
-    "bid": 5.6568,
-    "ask": 5.6568
+    "valor": 5.6779,
+    "variacao_pct": 0.37,
+    "bid": 5.6779,
+    "ask": 5.6779
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-24T07:50:27",
+    "ultima_atualizacao": "2026-12-24T14:28:02",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "EUA ampliam apoio às exportações e miram o mercado do arroz",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-24",
+          "url": "https://planetaarroz.com.br/eua-ampliam-apoio-as-exportacoes-e-miram-o-mercado-do-arroz/"
+        },
+        {
           "titulo": "Arrozes especiais crescem 3,8% em volume na contramão da categoria",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -641,14 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-23",
           "url": "https://planetaarroz.com.br/etanol-de-arroz-pode-abrir-novo-mercado-para-a-producao-da-zona-sul/"
-        },
-        {
-          "titulo": "Arroz/Cepea: Negociações desaceleram; Conab reduz estimativa de produção e estoques",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433435-arroz-cepea-negociacoes-desaceleram-conab-reduz-estimativa-de-producao-e-estoques.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
