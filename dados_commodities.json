@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-25T07:50:24",
+  "ultima_atualizacao": "2026-12-25T14:24:47",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6779,
@@ -8,8 +8,21 @@
     "ask": 5.6779
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-25T07:50:24",
-    "noticias": []
+    "ultima_atualizacao": "2026-12-25T14:24:47",
+    "noticias": [
+      {
+        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-25",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      },
+      {
+        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-25",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      }
+    ]
   },
   "commodities": {
     "arroz": {
