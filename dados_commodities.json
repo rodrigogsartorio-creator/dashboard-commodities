@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-24T14:28:02",
+  "ultima_atualizacao": "2026-12-25T07:50:24",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6779,
@@ -8,21 +8,8 @@
     "ask": 5.6779
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-24T14:28:02",
-    "noticias": [
-      {
-        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
-        "fonte": "IBGE SIDRA",
-        "data": "2026-12-24",
-        "url": "https://sidra.ibge.gov.br/tabela/5457"
-      },
-      {
-        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
-        "fonte": "IBGE SIDRA",
-        "data": "2026-12-24",
-        "url": "https://sidra.ibge.gov.br/tabela/5457"
-      }
-    ]
+    "ultima_atualizacao": "2026-12-25T07:50:24",
+    "noticias": []
   },
   "commodities": {
     "arroz": {
@@ -3693,22 +3680,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-15",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433044-trigo-cepea-reducao-da-safra-brasileira-amplia-necessidade-de-importacoes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "BR importa 237 mil t de trigo em dezembro; preço médio 11% superior ao de 2025",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-14",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433011-br-importa-237-mil-t-de-trigo-em-dezembro-preco-medio-11-superior-ao-de-2025.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.2,
-      "score_combinado": 0.03,
+      "score_noticias": 0.25,
+      "score_combinado": 0.05,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
@@ -4364,6 +4343,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-25",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-24",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4382,14 +4366,14 @@
           "data": "2026-12-21",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-18",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-25",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-24",
           "valor": 2.7157,
