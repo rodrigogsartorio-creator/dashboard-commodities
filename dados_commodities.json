@@ -1,28 +1,15 @@
 {
-  "ultima_atualizacao": "2026-12-25T14:24:47",
+  "ultima_atualizacao": "2026-12-28T07:50:27",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6779,
-    "variacao_pct": 0.37,
-    "bid": 5.6779,
-    "ask": 5.6779
+    "valor": null,
+    "variacao_pct": null,
+    "bid": null,
+    "ask": null
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-25T14:24:47",
-    "noticias": [
-      {
-        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
-        "fonte": "IBGE SIDRA",
-        "data": "2026-12-25",
-        "url": "https://sidra.ibge.gov.br/tabela/5457"
-      },
-      {
-        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
-        "fonte": "IBGE SIDRA",
-        "data": "2026-12-25",
-        "url": "https://sidra.ibge.gov.br/tabela/5457"
-      }
-    ]
+    "ultima_atualizacao": "2026-12-28T07:50:27",
+    "noticias": []
   },
   "commodities": {
     "arroz": {
@@ -3023,6 +3010,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja cai mais de 20 pontos em Chicago nesta 2ª feira com novas tensões entre China e EUA",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433563-soja-cai-mais-de-20-pontos-em-chicago-nesta-2-feira-com-novas-tensoes-entre-china-e-eua.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar",
           "tema": "Clima",
           "impacto": "neutro",
@@ -3077,14 +3072,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433465-dolar-impulsiona-preco-da-soja-no-brasil-em-2026.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja tem leve realização de lucros em Chicago nesta 3ª feira após forte rali; petróleo segue em alta",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433430-soja-tem-leve-realizacao-de-lucros-em-chicago-nesta-3-feira-apos-forte-rali-petroleo-segue-em-alta.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3677,31 +3664,15 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-21",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433404-brasil-acelera-importacoes-de-trigo-em-dezembro-e-retoma-embarques-do-cereal-ao-exterior.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Gargalos para importação recorde de trigo pelo Brasil acentuam \"tempestade perfeita\"",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-16",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433166-gargalos-para-importacao-recorde-de-trigo-pelo-brasil-acentuam-tempestade-perfeita.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Trigo/Cepea: Redução da safra brasileira amplia necessidade de importações",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-15",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433044-trigo-cepea-reducao-da-safra-brasileira-amplia-necessidade-de-importacoes.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.25,
-      "score_combinado": 0.05,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
+      "score_noticias": 0.5,
+      "score_combinado": 0.15,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Fatores de pressão de alta nas notícias: Trigo/Cepea: Queda na produção nacional amplia necessidade de importações.</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 80.739,
@@ -4271,6 +4242,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café retoma negócios em NY nesta 2ª feira com estabilidade diante de clima no Brasil ainda em foco",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433564-cafe-retoma-negocios-em-ny-nesta-2-feira-com-estabilidade-diante-de-clima-no-brasil-ainda-em-foco.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica dispara 5,4% em NY, atinge máxima de sete semanas e volta a flertar com os 300 cents/lb",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4325,14 +4304,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433438-cafe-arabica-retoma-altas-em-ny-nesta-3-enquanto-robusta-opera-perto-da-estabilidade-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café robusta sobe mais de 1% em Londres com clima no Brasil e possibilidade de recompra de posições",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433414-cafe-robusta-sobe-mais-de-1-em-londres-com-clima-no-brasil-e-possibilidade-de-recompra-de-posicoes.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4356,6 +4327,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-28",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-25",
           "valor": 2.7157,
           "variacao_pct": 0.0
@@ -4374,14 +4350,14 @@
           "data": "2026-12-22",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-21",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-28",
+          "valor": 2.7157,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-25",
           "valor": 2.7157,
