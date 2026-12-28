@@ -1,15 +1,28 @@
 {
-  "ultima_atualizacao": "2026-12-28T07:50:27",
+  "ultima_atualizacao": "2026-12-28T18:11:32",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": null,
-    "variacao_pct": null,
-    "bid": null,
-    "ask": null
+    "valor": 5.6691,
+    "variacao_pct": -0.15,
+    "bid": 5.6691,
+    "ask": 5.6691
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-28T07:50:27",
-    "noticias": []
+    "ultima_atualizacao": "2026-12-28T18:11:32",
+    "noticias": [
+      {
+        "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-28",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      },
+      {
+        "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
+        "fonte": "IBGE SIDRA",
+        "data": "2026-12-28",
+        "url": "https://sidra.ibge.gov.br/tabela/5457"
+      }
+    ]
   },
   "commodities": {
     "arroz": {
@@ -574,6 +587,22 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Arroz pode virar o jogo em 2027 após dois anos de aperto",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-28",
+          "url": "https://planetaarroz.com.br/arroz-pode-virar-o-jogo-em-2027-apos-dois-anos-de-aperto/"
+        },
+        {
+          "titulo": "Agricultores de Porto preservam cultivo tradicional de arroz crioulo",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-28",
+          "url": "https://planetaarroz.com.br/agricultores-de-porto-preservam-cultivo-tradicional-de-arroz-crioulo/"
+        },
+        {
           "titulo": "EUA ampliam apoio às exportações e miram o mercado do arroz",
           "tema": "Geopolítica",
           "impacto": "neutro",
@@ -620,22 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-23",
           "url": "https://planetaarroz.com.br/indonesia-pode-precisar-importar-arroz-em-2027-por-impacto-da-seca-na-producao/"
-        },
-        {
-          "titulo": "Bitcoin perde até para o arroz em 2026: quem investiu no grão teria quase 4 vezes mais dinheiro",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-23",
-          "url": "https://planetaarroz.com.br/bitcoin-perde-ate-para-o-arroz-em-2026-quem-investiu-no-grao-teria-quase-4-vezes-mais-dinheiro/"
-        },
-        {
-          "titulo": "Etanol de arroz pode abrir novo mercado para a produção da Zona Sul do RS",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-23",
-          "url": "https://planetaarroz.com.br/etanol-de-arroz-pode-abrir-novo-mercado-para-a-producao-da-zona-sul/"
         }
       ],
       "safra_noticias": [],
@@ -2370,6 +2383,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar cai mais de 2% em Nova Iorque e atinge menor nível em seis semanas",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433606-acucar-cai-mais-de-2-em-nova-iorque-e-atinge-menor-nivel-em-seis-semanas.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Açúcar dispara em Nova Iorque e Londres com real valorizado e corte na produção da Conab",
           "tema": "Safra",
           "impacto": "queda",
@@ -2384,14 +2405,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433509-moagem-da-safra-de-cana-2026-2027-no-norte-nordeste-ultrapassa-45-do-previsto-mantendo-mix-alcooleiro.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Preços do açúcar dispararam em 2026 diante de queda da produção da Índia, mas real fraco conteve ganhos",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-23",
-          "url": "https://safras.com.br/precos-do-acucar-dispararam-em-2026-diante-de-queda-da-producao-da-india-mas-real-fraco-conteve-ganhos/"
         },
         {
           "titulo": "Açúcar perde força em Nova Iorque e Londres após dados de produção do Brasil",
@@ -3010,6 +3023,38 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja fecha com mais de20 pts de baixa em Chicago com novas tensões entre China e EUA e pressão dofarelo",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433614-soja-fecha-com-mais-de-20-pts-de-baixa-em-chicago-com-novas-tensoes-entre-china-e-eua-e-forte-baixa-do-farelo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Tempo adverso indica revisões para baixo na safra de soja do Brasil, diz StoneX",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433603-tempo-adverso-indica-revisoes-para-baixo-na-safra-de-soja-do-brasil-diz-stonex.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja mantém perdas acima de 20 pontos em Chicago com pressão do farelo e temores sobre demanda chinesa",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433594-soja-mantem-perdas-acima-de-20-pontos-em-chicago-com-pressao-do-farelo-e-temores-sobre-demanda-chinesa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja/Cepea: Demanda firme sustenta preços, apesar de safra recorde",
+          "tema": "Safra",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433569-soja-cepea-demanda-firme-sustenta-precos-apesar-de-safra-recorde.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja cai mais de 20 pontos em Chicago nesta 2ª feira com novas tensões entre China e EUA",
           "tema": "Geopolítica",
           "impacto": "neutro",
@@ -3040,46 +3085,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433502-soja-ensaia-recuperacao-tecnica-em-chicago-nesta-4-feira-mas-forte-volatilidade-mantem-mercado-em-alerta.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja despenca mais de 25 pts em Chicago com novas tensões entre China e EUA, mas clima no Brasil ainda preocupa",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433495-soja-despenca-mais-de-25-pts-em-chicago-com-novas-tensoes-entre-china-e-eua-mas-clima-no-brasil-ainda-preocupa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja recua forte em Chicago após rally acompanha tombo de quase 2% do farelo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433477-soja-recua-forte-em-chicago-apos-rally-acompanha-tombo-de-quase-2-do-farelo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "USDA informa nova venda de mais de 200 mil t de soja para China",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433469-usda-informa-nova-venda-de-mais-de-200-mil-t-de-soja-para-china.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Dólar impulsiona preço da soja no Brasil em 2026",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433465-dolar-impulsiona-preco-da-soja-no-brasil-em-2026.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.24,
-      "score_noticias": 0.0,
-      "score_combinado": 0.14,
+      "score_noticias": -0.12,
+      "score_combinado": 0.09,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -4242,6 +4255,22 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica fecha com perdas superiores a 2% em NY e preços recuam também no Brasil",
+          "tema": "Mercado",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433608-cafe-arabica-fecha-com-perdas-superiores-a-2-em-ny-e-precos-recuam-tambem-no-brasil.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café volta a cair mais de 2% em NY em dia de forte pressão sobre as commodities",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-28",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433596-cafe-volta-a-cair-mais-de-2-em-ny-em-dia-de-forte-pressao-sobre-as-commodities.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café retoma negócios em NY nesta 2ª feira com estabilidade diante de clima no Brasil ainda em foco",
           "tema": "Clima",
           "impacto": "neutro",
@@ -4288,30 +4317,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433497-cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café robusta sobe mais de 1% em Londres, enquanto arábica recua em NY nesta 3ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433479-cafe-robusta-sobe-mais-de-1-em-londres-enquanto-arabica-recua-em-ny-nesta-3-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica retoma altas em NY nesta 3ª, enquanto robusta opera perto da estabilidade em Londres",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433438-cafe-arabica-retoma-altas-em-ny-nesta-3-enquanto-robusta-opera-perto-da-estabilidade-em-londres.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": -0.37,
-      "score_noticias": -0.12,
-      "score_combinado": -0.27,
+      "score_noticias": -0.25,
+      "score_combinado": -0.32,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -4328,8 +4341,8 @@
       "historico_5d": [
         {
           "data": "2026-12-28",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
+          "valor": 2.7143,
+          "variacao_pct": -0.05
         },
         {
           "data": "2026-12-25",
@@ -4355,8 +4368,8 @@
       "historico_30d": [
         {
           "data": "2026-12-28",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
+          "valor": 2.7143,
+          "variacao_pct": -0.05
         },
         {
           "data": "2026-12-25",
@@ -5009,7 +5022,7 @@
           "variacao_pct": null
         }
       ],
-      "variacao_mes_pct": 0.0,
+      "variacao_mes_pct": -0.05,
       "noticias": [
         {
           "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
@@ -5023,10 +5036,10 @@
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
-      "score_preco": 0.0,
+      "score_preco": -0.02,
       "score_noticias": 0.0,
-      "score_combinado": 0.0,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.0% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 2.49) e resistência (R$ 2.81).</li></ul>",
+      "score_combinado": -0.01,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 2.49) e resistência (R$ 2.81).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 2.4884,
