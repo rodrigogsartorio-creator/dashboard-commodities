@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-28T18:11:32",
+  "ultima_atualizacao": "2026-12-29T07:50:26",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6691,
@@ -8,18 +8,18 @@
     "ask": 5.6691
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-28T18:11:32",
+    "ultima_atualizacao": "2026-12-29T07:50:26",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-28",
+        "data": "2026-12-29",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-28",
+        "data": "2026-12-29",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -587,6 +587,14 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Arroz/Cepea: Preços se recuperam em 2026, mas margem de produtores segue negativa",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433627-arroz-cepea-precos-se-recuperam-em-2026-mas-margem-de-produtores-segue-negativa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Arroz pode virar o jogo em 2027 após dois anos de aperto",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -641,37 +649,20 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-23",
           "url": "https://planetaarroz.com.br/oferta-global-de-arroz-acende-alerta-para-2027-mas-cotacoes-internas-no-brasil-seguem-estagnadas/"
-        },
-        {
-          "titulo": "Indonésia pode precisar importar arroz em 2027 por impacto da seca na produção",
-          "tema": "Clima",
-          "impacto": "alta",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-23",
-          "url": "https://planetaarroz.com.br/indonesia-pode-precisar-importar-arroz-em-2027-por-impacto-da-seca-na-producao/"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.49,
-      "score_noticias": 0.12,
-      "score_combinado": -0.24,
+      "score_noticias": 0.0,
+      "score_combinado": -0.29,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.5% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 83.22) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 58.98,
       "resistencia": 83.22,
-      "red_flags": [
-        {
-          "tipo": "evento_externo",
-          "mensagem": "Evento externo detectado: Indonésia pode precisar importar arroz em 2027 por impacto da seca na produção",
-          "severidade": "media",
-          "impacto_tendencia": "alta",
-          "fonte": "Planeta Arroz",
-          "url": "https://planetaarroz.com.br/indonesia-pode-precisar-importar-arroz-em-2027-por-impacto-da-seca-na-producao/"
-        }
-      ],
+      "red_flags": [],
       "insight_gerado_por": "regras"
     },
     "feijao_carioca": {
@@ -2383,6 +2374,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar/Cepea: Maior produção brasileira pode reduzir déficit mundial em 2027",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433622-acucar-cepea-maior-producao-brasileira-pode-reduzir-deficit-mundial-em-2027.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Açúcar cai mais de 2% em Nova Iorque e atinge menor nível em seis semanas",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -2437,14 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433432-retro-2026-acucar-cepea-apos-queda-no-1-semestre-preco-se-recupera-e-atinge-maior-patamar-desde-maio-25.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar recua em Nova Iorque com avanço da produção brasileira",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433418-acucar-recua-em-nova-iorque-com-avanco-da-producao-brasileira.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3023,7 +3014,23 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
-          "titulo": "Soja fecha com mais de20 pts de baixa em Chicago com novas tensões entre China e EUA e pressão dofarelo",
+          "titulo": "Soja sobe timidamente em Chicago nesta 3ª feira, após queda intensa na sessão anterior",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433623-soja-sobe-timidamente-em-chicago-nesta-3-feira-apos-queda-intensa-na-sessao-anterior.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Brasil amplia de 52% para 72% participação nas importações de soja da União Europeia enquanto EUA perdem espaço",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433616-brasil-amplia-de-52-para-72-participacao-nas-importacoes-de-soja-da-uniao-europeia-enquanto-eua-perdem-espaco.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja fecha com mais de 20 pts de baixa em Chicago com novas tensões entre China e EUA e pressão do farelo",
           "tema": "Geopolítica",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
@@ -3069,22 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433557-soja-sobe-mais-de-17-pontos-em-chicago-recupera-parte-das-fortes-perdas-e-mantem-clima-no-brasil-no-radar.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja mantém leves altas em Chicago nesta 4ª, mas óleo cai mais de 1% acompanhando petróleo",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433535-soja-mantem-leves-altas-em-chicago-nesta-4-mas-oleo-cai-mais-de-1-acompanhando-petroleo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja ensaia recuperação técnica em Chicago nesta 4ª feira, mas forte volatilidade mantém mercado em alerta",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433502-soja-ensaia-recuperacao-tecnica-em-chicago-nesta-4-feira-mas-forte-volatilidade-mantem-mercado-em-alerta.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3663,6 +3654,14 @@
       "variacao_mes_pct": 0.01,
       "noticias": [
         {
+          "titulo": "Trigo/Cepea: Quebra de safra e problemas de qualidade elevam preços",
+          "tema": "Safra",
+          "impacto": "alta",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433626-trigo-cepea-quebra-de-safra-e-problemas-de-qualidade-elevam-precos.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Trigo/Cepea: Queda na produção nacional amplia necessidade de importações",
           "tema": "Safra",
           "impacto": "alta",
@@ -3683,9 +3682,9 @@
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.5,
-      "score_combinado": 0.15,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Fatores de pressão de alta nas notícias: Trigo/Cepea: Queda na produção nacional amplia necessidade de importações.</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
+      "score_noticias": 0.67,
+      "score_combinado": 0.22,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Fatores de pressão de alta nas notícias: Trigo/Cepea: Quebra de safra e problemas de qualidade elevam preços; Trigo/Cepea: Queda na produção nacional amplia necessidade de importações.</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 80.739,
@@ -4255,6 +4254,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café inicia 3ª feira com arábica em baixa em NY e robusta avançando em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433625-cafe-inicia-3-feira-com-arabica-em-baixa-em-ny-e-robusta-avancando-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica fecha com perdas superiores a 2% em NY e preços recuam também no Brasil",
           "tema": "Mercado",
           "impacto": "queda",
@@ -4309,14 +4316,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433503-cafe-arabica-recupera-parte-das-perdas-em-ny-nesta-4-feira-e-volatilidade-segue-intensa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica recua mais de 2% em NY com avanço dos estoques, enquanto robusta sobe em Londres",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433497-cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4340,6 +4339,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-29",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-28",
           "valor": 2.7143,
           "variacao_pct": -0.05
@@ -4358,14 +4362,14 @@
           "data": "2026-12-23",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-22",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-29",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-28",
           "valor": 2.7143,
