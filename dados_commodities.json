@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-29T07:50:26",
+  "ultima_atualizacao": "2026-12-29T15:19:29",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6691,
-    "variacao_pct": -0.15,
-    "bid": 5.6691,
-    "ask": 5.6691
+    "valor": 5.6797,
+    "variacao_pct": 0.19,
+    "bid": 5.6797,
+    "ask": 5.6797
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-29T07:50:26",
+    "ultima_atualizacao": "2026-12-29T15:19:29",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -595,6 +595,22 @@
           "url": "https://www.noticiasagricolas.com.br/noticias/graos/433627-arroz-cepea-precos-se-recuperam-em-2026-mas-margem-de-produtores-segue-negativa.html?utm_source=parceiros&utm_medium=rss"
         },
         {
+          "titulo": "El Niño derruba produtividade e safra de arroz de SC deve cair 6,72%",
+          "tema": "Clima",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-29",
+          "url": "https://planetaarroz.com.br/el-nino-derruba-produtividade-e-safra-de-arroz-de-sc-deve-cair-672/"
+        },
+        {
+          "titulo": "Cuba tem no RS um importante fornecedor de arroz",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-29",
+          "url": "https://planetaarroz.com.br/cuba-tem-no-rs-um-importante-fornecedor-de-arroz/"
+        },
+        {
           "titulo": "Arroz pode virar o jogo em 2027 após dois anos de aperto",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -633,22 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-23",
           "url": "https://planetaarroz.com.br/ano-de-2026-foi-de-excesso-de-oferta-disfarcado-por-recuperacao-de-preco-do-arroz/"
-        },
-        {
-          "titulo": "Mundo vê risco na oferta de arroz e preço interno não reage",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-23",
-          "url": "https://planetaarroz.com.br/mundo-ve-risco-na-oferta-de-arroz-e-preco-interno-nao-reage/"
-        },
-        {
-          "titulo": "Oferta global de arroz acende alerta para 2027, mas cotações internas no Brasil seguem estagnadas",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-23",
-          "url": "https://planetaarroz.com.br/oferta-global-de-arroz-acende-alerta-para-2027-mas-cotacoes-internas-no-brasil-seguem-estagnadas/"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3014,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja intensifica ganhos em Chicago, acompanhando altas do milho e do trigo",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433652-soja-intensifica-ganhos-em-chicago-acompanhando-altas-do-milho-e-do-trigo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "China volta a comprar soja dos EUA e negocia mais de 700 mil t, apesar de novas tensões comerciais",
+          "tema": "Geopolítica",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433636-china-volta-a-comprar-soja-dos-eua-e-negocia-mais-de-700-mil-toneladas-apesar-de-novas-tensoes-comerciais.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja sobe timidamente em Chicago nesta 3ª feira, após queda intensa na sessão anterior",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3060,22 +3076,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-28",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433569-soja-cepea-demanda-firme-sustenta-precos-apesar-de-safra-recorde.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja cai mais de 20 pontos em Chicago nesta 2ª feira com novas tensões entre China e EUA",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433563-soja-cai-mais-de-20-pontos-em-chicago-nesta-2-feira-com-novas-tensoes-entre-china-e-eua.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433557-soja-sobe-mais-de-17-pontos-em-chicago-recupera-parte-das-fortes-perdas-e-mantem-clima-no-brasil-no-radar.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4254,6 +4254,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Pressão vendedora predomina no mercado de café e arábica perde mais de 1,5% em NY",
+          "tema": "Mercado",
+          "impacto": "queda",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433653-pressao-vendedora-predomina-no-mercado-de-cafe-e-arabica-perde-mais-de-1-5-em-ny.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café inicia 3ª feira com arábica em baixa em NY e robusta avançando em Londres",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4308,25 +4316,17 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433512-retro-2026-cafe-cepea-safra-recorde-pressiona-cotacoes-estoques-baixos-e-clima-mantem-volatilidade.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica recupera parte das perdas em NY nesta 4ª feira e volatilidade segue intensa",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433503-cafe-arabica-recupera-parte-das-perdas-em-ny-nesta-4-feira-e-volatilidade-segue-intensa.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": -0.37,
-      "score_noticias": -0.25,
-      "score_combinado": -0.32,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
+      "score_noticias": -0.38,
+      "score_combinado": -0.37,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Fatores de pressão de queda nas notícias: Pressão vendedora predomina no mercado de café e arábica perde mais de 1,5%; Café arábica fecha com perdas superiores a 2% em NY e preços recuam também .</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
-      "recomendacao": "aguardar",
+      "recomendacao": "segurar",
       "suporte": 1427.63,
       "resistencia": 1826.58,
       "red_flags": [],
