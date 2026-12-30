@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-30T07:50:24",
+  "ultima_atualizacao": "2026-12-30T15:07:42",
   "status_coleta": "parcial",
   "dolar": {
-    "valor": 5.6797,
-    "variacao_pct": 0.19,
-    "bid": 5.6797,
-    "ask": 5.6797
+    "valor": 5.6768,
+    "variacao_pct": -0.05,
+    "bid": 5.6768,
+    "ask": 5.6768
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-30T07:50:24",
+    "ultima_atualizacao": "2026-12-30T15:07:42",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -587,6 +587,38 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Próximo ano deve ser de aperto gradual da oferta de arroz",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-30",
+          "url": "https://planetaarroz.com.br/proximo-ano-deve-ser-de-aperto-gradual-da-oferta-de-arroz/"
+        },
+        {
+          "titulo": "Irga paga mais de R$ 17 milhões a 757 produtores de arroz atingidos pelas enchentes",
+          "tema": "Clima",
+          "impacto": "alta",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-30",
+          "url": "https://planetaarroz.com.br/irga-paga-mais-de-r-17-milhoes-a-757-produtores-de-arroz-atingidos-pelas-enchente/"
+        },
+        {
+          "titulo": "Conab publica regras de leilão público de arroz de até R$ 380 milhões; RS terá maior fatia",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-30",
+          "url": "https://planetaarroz.com.br/conab-publica-regras-de-leilao-publico-de-arroz-de-ate-r-380-milhoes-rs-tera-maior-fatia/"
+        },
+        {
+          "titulo": "Produção de arroz de Bangladesh deve alcançar 37,4 mi de t em 2026/27",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-30",
+          "url": "https://planetaarroz.com.br/producao-de-arroz-de-bangladesh-deve-alcancar-374-mi-de-t-em-2026-27/"
+        },
+        {
           "titulo": "Arroz/Cepea: Preços se recuperam em 2026, mas margem de produtores segue negativa",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -617,52 +649,29 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-28",
           "url": "https://planetaarroz.com.br/arroz-pode-virar-o-jogo-em-2027-apos-dois-anos-de-aperto/"
-        },
-        {
-          "titulo": "Agricultores de Porto preservam cultivo tradicional de arroz crioulo",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-28",
-          "url": "https://planetaarroz.com.br/agricultores-de-porto-preservam-cultivo-tradicional-de-arroz-crioulo/"
-        },
-        {
-          "titulo": "EUA ampliam apoio às exportações e miram o mercado do arroz",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-24",
-          "url": "https://planetaarroz.com.br/eua-ampliam-apoio-as-exportacoes-e-miram-o-mercado-do-arroz/"
-        },
-        {
-          "titulo": "Arrozes especiais crescem 3,8% em volume na contramão da categoria",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/graos/433510-arrozes-especiais-crescem-3-8-em-volume-na-contramao-da-categoria.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Ano de 2026 foi de excesso de oferta disfarçado por recuperação de preço do arroz",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-23",
-          "url": "https://planetaarroz.com.br/ano-de-2026-foi-de-excesso-de-oferta-disfarcado-por-recuperacao-de-preco-do-arroz/"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.49,
-      "score_noticias": 0.0,
-      "score_combinado": -0.29,
+      "score_noticias": 0.12,
+      "score_combinado": -0.24,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.5% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 83.22) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
       "recomendacao": "aguardar",
       "suporte": 58.98,
       "resistencia": 83.22,
-      "red_flags": [],
+      "red_flags": [
+        {
+          "tipo": "evento_externo",
+          "mensagem": "Evento externo detectado: Irga paga mais de R$ 17 milhões a 757 produtores de arroz atingidos pelas enchentes",
+          "severidade": "media",
+          "impacto_tendencia": "alta",
+          "fonte": "Planeta Arroz",
+          "url": "https://planetaarroz.com.br/irga-paga-mais-de-r-17-milhoes-a-757-produtores-de-arroz-atingidos-pelas-enchente/"
+        }
+      ],
       "insight_gerado_por": "regras"
     },
     "feijao_carioca": {
@@ -2374,6 +2383,14 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Mercado internacional de açúcar pode ter primeiro déficit de oferta após quatro anos de excedentes em 2027",
+          "tema": "Oferta & Demanda",
+          "impacto": "queda",
+          "fonte": "SAFRAS",
+          "data": "2026-12-30",
+          "url": "https://safras.com.br/mercado-internacional-de-acucar-pode-ter-primeiro-deficit-de-oferta-apos-quatro-anos-de-excedentes-em-2027/"
+        },
+        {
           "titulo": "Açúcar acompanha incertezas sobre oferta global e perspectivas para a safra brasileira",
           "tema": "Safra",
           "impacto": "neutro",
@@ -2388,14 +2405,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-29",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433622-acucar-cepea-maior-producao-brasileira-pode-reduzir-deficit-mundial-em-2027.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar reage em NY com perspectiva de maiores importações indianas e menor produção brasileira",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "SAFRAS",
-          "data": "2026-12-29",
-          "url": "https://safras.com.br/acucar-reage-em-ny-com-perspectiva-de-maiores-importacoes-indianas-e-menor-producao-brasileira/"
         },
         {
           "titulo": "Açúcar cai mais de 2% em Nova Iorque e atinge menor nível em seis semanas",
@@ -2442,8 +2451,8 @@
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.4,
-      "score_noticias": -0.12,
-      "score_combinado": 0.19,
+      "score_noticias": -0.25,
+      "score_combinado": 0.14,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+1.2% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 131.21) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -3014,6 +3023,22 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja volta a cair em Chicago nesta 4ª feira, com pressão mais intensa sobre o óleo e petróleo em forte baixa",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433718-soja-volta-a-cair-em-chicago-nesta-4-feira-com-pressao-mais-intensa-sobre-o-oleo-e-petroleo-em-forte-baixa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Grupo Labhoro mantém projeção de 177,7 milhões de t para safra brasileira de soja 26/27",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433714-grupo-labhoro-mantem-projecao-de-177-7-milhoes-de-t-para-safra-brasileira-de-soja-26-27.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja recua em Chicago nesta 4ª feira em mais um dia de ajustes na reta final de 2026",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3060,22 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-29",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433623-soja-sobe-timidamente-em-chicago-nesta-3-feira-apos-queda-intensa-na-sessao-anterior.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Brasil amplia de 52% para 72% participação nas importações de soja da União Europeia enquanto EUA perdem espaço",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-29",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433616-brasil-amplia-de-52-para-72-participacao-nas-importacoes-de-soja-da-uniao-europeia-enquanto-eua-perdem-espaco.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja fecha com mais de 20 pts de baixa em Chicago com novas tensões entre China e EUA e pressão do farelo",
-          "tema": "Geopolítica",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433614-soja-fecha-com-mais-de-20-pts-de-baixa-em-chicago-com-novas-tensoes-entre-china-e-eua-e-forte-baixa-do-farelo.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4254,6 +4263,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica acumula novas perdas em NY e robusta devolve ganhos da manhã em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433719-cafe-arabica-acumula-novas-perdas-em-ny-e-robusta-devolve-ganhos-da-manha-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica estende perdas em NY nesta 4ª feira, enquanto robusta ensaia recuperação em Londres",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4308,14 +4325,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-28",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433596-cafe-volta-a-cair-mais-de-2-em-ny-em-dia-de-forte-pressao-sobre-as-commodities.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café retoma negócios em NY nesta 2ª feira com estabilidade diante de clima no Brasil ainda em foco",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433564-cafe-retoma-negocios-em-ny-nesta-2-feira-com-estabilidade-diante-de-clima-no-brasil-ainda-em-foco.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
