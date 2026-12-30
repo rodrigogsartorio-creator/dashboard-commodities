@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-29T15:19:29",
+  "ultima_atualizacao": "2026-12-30T07:50:24",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6797,
@@ -8,18 +8,18 @@
     "ask": 5.6797
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-29T15:19:29",
+    "ultima_atualizacao": "2026-12-30T07:50:24",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-29",
+        "data": "2026-12-30",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-29",
+        "data": "2026-12-30",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -2374,12 +2374,28 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar acompanha incertezas sobre oferta global e perspectivas para a safra brasileira",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433667-acucar-acompanha-incertezas-sobre-oferta-global-e-perspectivas-para-a-safra-brasileira.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Açúcar/Cepea: Maior produção brasileira pode reduzir déficit mundial em 2027",
           "tema": "Safra",
           "impacto": "neutro",
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-29",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433622-acucar-cepea-maior-producao-brasileira-pode-reduzir-deficit-mundial-em-2027.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Açúcar reage em NY com perspectiva de maiores importações indianas e menor produção brasileira",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "SAFRAS",
+          "data": "2026-12-29",
+          "url": "https://safras.com.br/acucar-reage-em-ny-com-perspectiva-de-maiores-importacoes-indianas-e-menor-producao-brasileira/"
         },
         {
           "titulo": "Açúcar cai mais de 2% em Nova Iorque e atinge menor nível em seis semanas",
@@ -2420,22 +2436,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433489-etanol-de-milho-vira-protagonista-da-safra-e-acucar-perde-espaco-mostra-conab.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Conab reduz projeção para produção de cana 26/27 e eleva para etanol de milho",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433459-conab-reduz-projecao-para-producao-de-cana-2627-e-eleva-para-etanol-de-milho.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Retro 2026 - Açúcar/Cepea: Após queda no 1º semestre, preço se recupera e atinge maior patamar desde maio/25",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433432-retro-2026-acucar-cepea-apos-queda-no-1-semestre-preco-se-recupera-e-atinge-maior-patamar-desde-maio-25.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3014,6 +3014,30 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja recua em Chicago nesta 4ª feira em mais um dia de ajustes na reta final de 2026",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433682-soja-recua-em-chicago-nesta-4-feira-em-mais-um-dia-de-ajustes-na-reta-final-de-2026.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Soja acompanha fortes altas do milho e do trigo e encerra terça-feira em alta em Chicago",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433677-soja-acompanha-fortes-altas-do-milho-e-do-trigo-e-encerra-terca-feira-em-alta-em-chicago.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Exportação de soja do Brasil deve fechar 2026 com alta de 4,8%; farelo avança 11,7%, diz Anec",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433664-exportacao-de-soja-do-brasil-deve-fechar-2026-com-alta-de-48-farelo-avanca-117-diz-anec.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja intensifica ganhos em Chicago, acompanhando altas do milho e do trigo",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3052,38 +3076,14 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-28",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433614-soja-fecha-com-mais-de-20-pts-de-baixa-em-chicago-com-novas-tensoes-entre-china-e-eua-e-forte-baixa-do-farelo.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Tempo adverso indica revisões para baixo na safra de soja do Brasil, diz StoneX",
-          "tema": "Clima",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433603-tempo-adverso-indica-revisoes-para-baixo-na-safra-de-soja-do-brasil-diz-stonex.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja mantém perdas acima de 20 pontos em Chicago com pressão do farelo e temores sobre demanda chinesa",
-          "tema": "Oferta & Demanda",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433594-soja-mantem-perdas-acima-de-20-pontos-em-chicago-com-pressao-do-farelo-e-temores-sobre-demanda-chinesa.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja/Cepea: Demanda firme sustenta preços, apesar de safra recorde",
-          "tema": "Safra",
-          "impacto": "queda",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433569-soja-cepea-demanda-firme-sustenta-precos-apesar-de-safra-recorde.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": 0.24,
-      "score_noticias": -0.12,
-      "score_combinado": 0.09,
+      "score_noticias": 0.0,
+      "score_combinado": 0.14,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (+0.7% nos últimos 7 pregões).</li><li>Preço próximo à resistência histórica (R$ 162.02) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
       "recomendacao": "aguardar",
@@ -4254,6 +4254,30 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Café arábica estende perdas em NY nesta 4ª feira, enquanto robusta ensaia recuperação em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433686-cafe-arabica-estende-perdas-em-ny-nesta-4-feira-enquanto-robusta-ensaia-recuperacao-em-londres.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café/Cepea: Oferta restrita de cafés de qualidade deve influenciar preços em 2027",
+          "tema": "Oferta & Demanda",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433685-cafe-cepea-oferta-restrita-de-cafes-de-qualidade-deve-influenciar-precos-em-2027.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Café registra baixas de mais de 3% no físico brasileiro e amplia perdas em Nova York",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-29",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433679-cafe-registra-baixas-de-mais-de-3-no-fisico-brasileiro-e-amplia-perdas-em-nova-york.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Pressão vendedora predomina no mercado de café e arábica perde mais de 1,5% em NY",
           "tema": "Mercado",
           "impacto": "queda",
@@ -4292,41 +4316,17 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-28",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433564-cafe-retoma-negocios-em-ny-nesta-2-feira-com-estabilidade-diante-de-clima-no-brasil-ainda-em-foco.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica dispara 5,4% em NY, atinge máxima de sete semanas e volta a flertar com os 300 cents/lb",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433552-cafe-arabica-dispara-5-4-em-ny-atinge-maxima-de-sete-semanas-e-volta-a-flertar-com-os-300-cents-lb.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café arábica dispara mais de 4% em NY e rompe os 290 cents/lb nesta 4ª feira",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433538-cafe-arabica-dispara-mais-de-4-em-ny-e-rompe-os-290-cents-lb-nesta-4-feira.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Retro 2026 - Café/Cepea: Safra recorde pressiona cotações; estoques baixos e clima mantêm volatilidade",
-          "tema": "Clima",
-          "impacto": "queda",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-23",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433512-retro-2026-cafe-cepea-safra-recorde-pressiona-cotacoes-estoques-baixos-e-clima-mantem-volatilidade.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "alta",
       "score_preco": -0.37,
-      "score_noticias": -0.38,
-      "score_combinado": -0.37,
-      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Fatores de pressão de queda nas notícias: Pressão vendedora predomina no mercado de café e arábica perde mais de 1,5%; Café arábica fecha com perdas superiores a 2% em NY e preços recuam também .</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
+      "score_noticias": -0.25,
+      "score_combinado": -0.32,
+      "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-1.1% nos últimos 7 pregões).</li><li>Preço em zona neutra entre suporte (R$ 1427.63) e resistência (R$ 1826.58).</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Perspectiva de pressão no médio prazo (90-360 dias).</li><li>Considere contratos mais longos ou estoque estratégico.</li></ul>",
-      "recomendacao": "segurar",
+      "recomendacao": "aguardar",
       "suporte": 1427.63,
       "resistencia": 1826.58,
       "red_flags": [],
@@ -4338,6 +4338,11 @@
       "fonte_primaria": "CEPEA/CNA via NoticiasAgricolas",
       "status": "ok",
       "historico_5d": [
+        {
+          "data": "2026-12-30",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-29",
           "valor": 2.7143,
@@ -4357,14 +4362,14 @@
           "data": "2026-12-24",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-23",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-30",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-29",
           "valor": 2.7143,
@@ -5028,6 +5033,14 @@
       ],
       "variacao_mes_pct": -0.05,
       "noticias": [
+        {
+          "titulo": "Leite/Cepea: Produção deve crescer menos; recuperação do preço depende da demanda",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/leite/433683-leite-cepea-producao-deve-crescer-menos-recuperacao-do-preco-depende-da-demanda.html?utm_source=parceiros&utm_medium=rss"
+        },
         {
           "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
           "tema": "Mercado",
