@@ -1,14 +1,14 @@
 {
-  "ultima_atualizacao": "2026-12-31T07:50:24",
+  "ultima_atualizacao": "2026-12-31T15:15:46",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6768,
-    "variacao_pct": -0.05,
+    "variacao_pct": 0.0,
     "bid": 5.6768,
     "ask": 5.6768
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-31T07:50:24",
+    "ultima_atualizacao": "2026-12-31T15:15:46",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
@@ -587,6 +587,22 @@
       "variacao_mes_pct": -1.39,
       "noticias": [
         {
+          "titulo": "Arroz gaúcho avança para fase reprodutiva após plantio",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-31",
+          "url": "https://planetaarroz.com.br/arroz-gaucho-avanca-para-fase-reprodutiva-apos-plantio/"
+        },
+        {
+          "titulo": "Conab negocia contratos de opção de venda equivalentes a 128,3 mil toneladas de arroz",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Planeta Arroz",
+          "data": "2026-12-31",
+          "url": "https://planetaarroz.com.br/conab-negocia-contratos-de-opcao-de-venda-equivalentes-a-1283-mil-toneladas-de-arroz/"
+        },
+        {
           "titulo": "Próximo ano deve ser de aperto gradual da oferta de arroz",
           "tema": "Oferta & Demanda",
           "impacto": "neutro",
@@ -633,22 +649,6 @@
           "fonte": "Planeta Arroz",
           "data": "2026-12-29",
           "url": "https://planetaarroz.com.br/el-nino-derruba-produtividade-e-safra-de-arroz-de-sc-deve-cair-672/"
-        },
-        {
-          "titulo": "Cuba tem no RS um importante fornecedor de arroz",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-29",
-          "url": "https://planetaarroz.com.br/cuba-tem-no-rs-um-importante-fornecedor-de-arroz/"
-        },
-        {
-          "titulo": "Arroz pode virar o jogo em 2027 após dois anos de aperto",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Planeta Arroz",
-          "data": "2026-12-28",
-          "url": "https://planetaarroz.com.br/arroz-pode-virar-o-jogo-em-2027-apos-dois-anos-de-aperto/"
         }
       ],
       "safra_noticias": [],
