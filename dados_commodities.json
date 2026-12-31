@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-30T15:07:42",
+  "ultima_atualizacao": "2026-12-31T07:50:24",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6768,
@@ -8,18 +8,18 @@
     "ask": 5.6768
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-30T15:07:42",
+    "ultima_atualizacao": "2026-12-31T07:50:24",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-30",
+        "data": "2026-12-31",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-30",
+        "data": "2026-12-31",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -2383,6 +2383,22 @@
       "variacao_mes_pct": 4.1,
       "noticias": [
         {
+          "titulo": "Açúcar recua em Nova Iorque e Londres com dólar mais forte e queda do petróleo",
+          "tema": "Câmbio",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433733-acucar-recua-em-nova-iorque-e-londres-com-dolar-mais-forte-e-queda-do-petroleo.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
+          "titulo": "Moagem na safra de cana 2026-2027 no Norte-Nordeste supera metade do previsto com mix alcooleiro firme",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433721-moagem-na-safra-de-cana-2026-2027-no-norte-nordeste-supera-metade-do-previsto-com-mix-alcooleiro-firme.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Mercado internacional de açúcar pode ter primeiro déficit de oferta após quatro anos de excedentes em 2027",
           "tema": "Oferta & Demanda",
           "impacto": "queda",
@@ -2429,22 +2445,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-23",
           "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433509-moagem-da-safra-de-cana-2026-2027-no-norte-nordeste-ultrapassa-45-do-previsto-mantendo-mix-alcooleiro.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Açúcar perde força em Nova Iorque e Londres após dados de produção do Brasil",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433492-acucar-perde-forca-em-nova-iorque-e-londres-apos-dados-de-producao-do-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Etanol de milho vira protagonista da safra e açúcar perde espaço, mostra Conab",
-          "tema": "Safra",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-22",
-          "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/433489-etanol-de-milho-vira-protagonista-da-safra-e-acucar-perde-espaco-mostra-conab.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -3023,6 +3023,14 @@
       "variacao_mes_pct": 4.06,
       "noticias": [
         {
+          "titulo": "Soja recua em Chicago com pressão do petróleo e do dólar, enquanto produtividade em MT preocupa",
+          "tema": "Safra",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433731-soja-recua-em-chicago-com-pressao-do-petroleo-e-do-dolar-enquanto-produtividade-em-mt-preocupa.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Soja volta a cair em Chicago nesta 4ª feira, com pressão mais intensa sobre o óleo e petróleo em forte baixa",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -3077,14 +3085,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-29",
           "url": "https://www.noticiasagricolas.com.br/noticias/soja/433636-china-volta-a-comprar-soja-dos-eua-e-negocia-mais-de-700-mil-toneladas-apesar-de-novas-tensoes-comerciais.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Soja sobe timidamente em Chicago nesta 3ª feira, após queda intensa na sessão anterior",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-29",
-          "url": "https://www.noticiasagricolas.com.br/noticias/soja/433623-soja-sobe-timidamente-em-chicago-nesta-3-feira-apos-queda-intensa-na-sessao-anterior.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4263,6 +4263,14 @@
       "variacao_mes_pct": 2.97,
       "noticias": [
         {
+          "titulo": "Preços do café fecham com alta em NY nesta 4ª feira (30); robusta recua em Londres",
+          "tema": "Mercado",
+          "impacto": "neutro",
+          "fonte": "Notícias Agrícolas",
+          "data": "2026-12-30",
+          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433739-arabica-coffee-rebounds-as-pending-brazil-coffee-gradings-fall-rich-asplund-barchart-1-hour-ago-columnist-dark-roasted-coffee-beans-with-scoop-by-rattanapol-via-shutterstock-dark-roasted-coffee-beans-with-scoop-by-rattanapol-via-shutterstock-march-arabica.html?utm_source=parceiros&utm_medium=rss"
+        },
+        {
           "titulo": "Café arábica acumula novas perdas em NY e robusta devolve ganhos da manhã em Londres",
           "tema": "Mercado",
           "impacto": "neutro",
@@ -4317,14 +4325,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-28",
           "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433608-cafe-arabica-fecha-com-perdas-superiores-a-2-em-ny-e-precos-recuam-tambem-no-brasil.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Café volta a cair mais de 2% em NY em dia de forte pressão sobre as commodities",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-28",
-          "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433596-cafe-volta-a-cair-mais-de-2-em-ny-em-dia-de-forte-pressao-sobre-as-commodities.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
@@ -4348,6 +4348,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2026-12-31",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-30",
           "valor": 2.7143,
           "variacao_pct": 0.0
@@ -4366,14 +4371,14 @@
           "data": "2026-12-25",
           "valor": 2.7157,
           "variacao_pct": 0.0
-        },
-        {
-          "data": "2026-12-24",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2026-12-31",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-30",
           "valor": 2.7143,
