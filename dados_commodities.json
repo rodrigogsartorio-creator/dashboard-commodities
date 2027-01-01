@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-31T15:15:46",
+  "ultima_atualizacao": "2027-01-01T07:50:19",
   "status_coleta": "parcial",
   "dolar": {
     "valor": 5.6768,
@@ -8,18 +8,18 @@
     "ask": 5.6768
   },
   "safra": {
-    "ultima_atualizacao": "2026-12-31T15:15:46",
+    "ultima_atualizacao": "2027-01-01T07:50:19",
     "noticias": [
       {
         "titulo": "IBGE — Quantidade produzida (Brasil): .. t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-31",
+        "data": "2027-01-01",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       },
       {
         "titulo": "IBGE — Área colhida (Brasil): 100646477 t em 2025",
         "fonte": "IBGE SIDRA",
-        "data": "2026-12-31",
+        "data": "2027-01-01",
         "url": "https://sidra.ibge.gov.br/tabela/5457"
       }
     ]
@@ -3677,25 +3677,17 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-22",
           "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433434-trigo-cepea-queda-na-producao-nacional-amplia-necessidade-de-importacoes.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Brasil acelera importações de trigo em dezembro e retoma embarques do cereal ao exterior",
-          "tema": "Câmbio",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/trigo/433404-brasil-acelera-importacoes-de-trigo-em-dezembro-e-retoma-embarques-do-cereal-ao-exterior.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
       "tendencia_curta": "estavel",
       "tendencia_media": "estavel",
       "score_preco": -0.08,
-      "score_noticias": 0.67,
-      "score_combinado": 0.22,
+      "score_noticias": 1.0,
+      "score_combinado": 0.35,
       "insight_curto_prazo": "<ul class='insight-list'><li>Preço estável (-0.2% nos últimos 7 pregões).</li><li>Fatores de pressão de alta nas notícias: Trigo/Cepea: Quebra de safra e problemas de qualidade elevam preços; Trigo/Cepea: Queda na produção nacional amplia necessidade de importações.</li><li>Preço próximo à resistência histórica (R$ 94.69) — zona de pressão vendedora; possível correção à frente.</li></ul>",
       "insight_medio_prazo": "<ul class='insight-list'><li>Mercado equilibrado no médio prazo (90-360 dias).</li><li>Contratos padrão adequados.</li></ul>",
-      "recomendacao": "aguardar",
+      "recomendacao": "comprar",
       "suporte": 80.739,
       "resistencia": 94.6872,
       "red_flags": [],
@@ -4348,6 +4340,11 @@
       "status": "ok",
       "historico_5d": [
         {
+          "data": "2027-01-01",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
+        {
           "data": "2026-12-31",
           "valor": 2.7143,
           "variacao_pct": 0.0
@@ -4366,14 +4363,14 @@
           "data": "2026-12-28",
           "valor": 2.7143,
           "variacao_pct": -0.05
-        },
-        {
-          "data": "2026-12-25",
-          "valor": 2.7157,
-          "variacao_pct": 0.0
         }
       ],
       "historico_30d": [
+        {
+          "data": "2027-01-01",
+          "valor": 2.7143,
+          "variacao_pct": 0.0
+        },
         {
           "data": "2026-12-31",
           "valor": 2.7143,
@@ -5054,14 +5051,6 @@
           "fonte": "Notícias Agrícolas",
           "data": "2026-12-30",
           "url": "https://www.noticiasagricolas.com.br/noticias/leite/433683-leite-cepea-producao-deve-crescer-menos-recuperacao-do-preco-depende-da-demanda.html?utm_source=parceiros&utm_medium=rss"
-        },
-        {
-          "titulo": "Importações brasileiras de leite e queijo já superam em dezembro todo o volume adquirido no mesmo mês de 2025",
-          "tema": "Mercado",
-          "impacto": "neutro",
-          "fonte": "Notícias Agrícolas",
-          "data": "2026-12-21",
-          "url": "https://www.noticiasagricolas.com.br/noticias/leite/433405-importacoes-brasileiras-de-leite-e-queijo-ja-superam-em-dezembro-todo-o-volume-adquirido-no-mesmo-mes-de-2025.html?utm_source=parceiros&utm_medium=rss"
         }
       ],
       "safra_noticias": [],
